@@ -60,7 +60,7 @@ def header(lang, page, copy):
     select = langswitch.select_html(lang, lambda code: route(code, page))
     return f'''<header class="site-header">
   <div class="wrap topbar">
-    <a class="brand" href="{route(lang)}"><img class="brand-mark" src="{esc(copy["_icon"])}" alt="" width="32" height="32">{esc(copy["brand"])}</a>
+    <a class="brand" href="{route(lang)}"><img class="brand-mark" src="{esc(copy["_icon"])}" alt="" width="32" height="32"><span class="brand-name">{esc(copy["brand"])}</span></a>
     <nav class="desktop-nav" aria-label="{esc(labels["menu"])}">{links}</nav>
     <div class="header-controls">
       {select}

@@ -75,6 +75,7 @@ p { text-wrap: pretty; }
   white-space: nowrap;
 }
 .brand-mark { width: 2rem; flex: 0 0 auto; }
+.brand-name { min-width: 0; }
 .desktop-nav, .site-footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1.35rem; }
 .desktop-nav a, .site-footer a, .mobile-nav a {
   display: flex;
@@ -314,7 +315,13 @@ p { text-wrap: pretty; }
 
 @media (max-width: 760px) {
   :root { --gutter: 1rem; }
-  .topbar { min-height: 4.25rem; grid-template-columns: auto minmax(0, 1fr); gap: .6rem; }
+  .topbar { min-height: 4.25rem; grid-template-columns: minmax(0, 1fr) auto; gap: .6rem; }
+  /* 긴 브랜드 이름이 언어 선택기를 짜부라뜨리지 않게: 선택기 폭을 고정하고 브랜드는 두 줄까지 감고 넘치면 말줄임 */
+  .brand { min-width: 0; max-width: 100%; white-space: normal; line-height: 1.05; }
+  .brand-name { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
+  .header-controls { flex: 0 0 auto; }
+  .ipe-lang { flex: 0 0 auto; }
+  .ipe-lang__select { width: 8.5rem; text-overflow: ellipsis; }
   .desktop-nav { display: none; }
   .mobile-nav { display: block; flex: 0 0 44px; }
   .hero { min-height: 0; grid-template-columns: 1fr; text-align: center; border-radius: 1.5rem; gap: 2rem; }
@@ -325,9 +332,9 @@ p { text-wrap: pretty; }
 }
 
 @media (max-width: 420px) {
-  .brand { gap: .4rem; font-size: 1.3rem; }
+  .brand { gap: .4rem; font-size: 1.15rem; }
   .brand-mark { width: 1.6rem; }
-  .ipe-lang__select { padding-inline: .4rem; }
+  .ipe-lang__select { width: 6.25rem; padding-inline: .4rem; }
   .hero { padding: 1.65rem 1rem 1.8rem; }
   .preview, .play .stores { grid-template-columns: 1fr; }
   .preview .pond { justify-self: center; }
