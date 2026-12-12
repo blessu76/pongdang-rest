@@ -7,65 +7,65 @@
       "body": [
         "설정 화면은 위에서부터 효과음·배경음·햅틱 스위치, 언어 선택, 동작 줄이기 스위치 순서예요. 그 아래에 계절 테마(봄·여름·가을·겨울)를 라디오로 고르고, 마지막에 정보 항목으로 릴리즈 노트·개인정보처리방침·이용약관·버전을 두었어요. 기기에 남는 값은 이 여섯 가지 설정과 무한 도전의 최고 거리, 딱 이만큼이에요.",
         "설정의 언어는 기기 언어 따라가기와 12개 언어(한국어·영어·일본어·중국어 번체·스페인어·포르투갈어(브라질)·프랑스어·독일어·인도네시아어·태국어·베트남어·튀르키예어) 중에서 고를 수 있어요. 계절 테마는 홈 화면 연못의 분위기만 바꾸고 판 규칙은 건드리지 않아요. 동작 줄이기를 켜면 버튼과 연출이 즉시 반응하도록 짧아지고, 기기의 '동작 줄이기' 설정도 같이 따라가요.",
-        "최고 거리는 무한 도전에서만 갱신되는 값으로, 지금보다 멀리 간 기록일 때만 저장돼요. iOS에서는 이 기록과 설정이 iCloud로 동기화되고, 순위표 점수와 닉네임은 Game Center가 맡아요. Android에서는 지금 기기 안에만 저장되고 클라우드 동기화와 순위표는 없어요. 어느 쪽이든 기록을 저장하지 못하면 '기록을 저장하지 못했습니다'라고 알려 주고, 그때도 판은 그대로 이어져요."
+        "최고 거리는 무한 도전에서만 갱신되는 값으로, 지금보다 멀리 간 기록일 때만 저장돼요. iOS에서는 이 기록과 설정이 iCloud로 동기화되고, 순위표 점수와 별명은 Game Center가 맡아요. Android에서는 지금 기기 안에만 저장되고 클라우드 동기화와 순위표는 없어요. 어느 쪽이든 기록을 저장하지 못하면 '기록을 저장하지 못했습니다'라고 알려 주고, 그때도 판은 그대로 이어져요."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "en": {
       "title": "Six settings and your best distance",
       "summary": "Sound effects, music, haptics, language, reduced motion and home season — what gets saved, and where it stays.",
       "body": [
-        "The settings screen runs top to bottom as switches for sound effects, music and haptics, then the language picker, then the reduced motion switch. Below that you choose a season theme (spring, summer, autumn, winter) with radio buttons, and at the end an About group holds release notes, the privacy policy, the terms and the version. What stays on your device is exactly these six settings plus your best distance in Endless.",
+        "The settings screen runs top to bottom as switches for sound effects, music and haptics, then the language picker, then the reduced motion switch. Below that you choose a season theme (spring, summer, autumn, winter) with radio buttons, and at the end an About group holds release notes, the privacy policy, the terms and the version. What stays on your device is exactly these six settings plus your best distance in Endless Challenge.",
         "The language setting offers Follow device language and twelve languages (Korean, English, Japanese, Traditional Chinese, Spanish, Brazilian Portuguese, French, German, Indonesian, Thai, Vietnamese and Turkish). The season theme only changes the mood of the pond on the home screen; it never touches the board rules. Reduced motion shortens buttons and effects so they respond instantly, and it also follows your device’s reduced motion setting.",
-        "Your best distance is a value only Endless renews, and it is saved only when the run goes farther than the one before. On iOS this record and your settings sync through iCloud, while leaderboard scores and nicknames are handled by Game Center. On Android everything is stored on the device only, with no cloud sync and no leaderboards. Either way, if a record cannot be saved the app says so and the run keeps going."
+        "Your best distance is a value only Endless Challenge renews, and it is saved only when the run goes farther than the one before. On iOS this record and your settings sync through iCloud, while leaderboard scores and nicknames are handled by Game Center. On Android everything is stored on the device only, with no cloud sync and no leaderboards. Either way, if a record cannot be saved the app says so and the run keeps going."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "ja": {
       "title": "6つの設定と最高距離の記録",
-      "summary": "効果音・BGM・ハプティクス・言語・動作軽減・ホームの季節——何を保存し、どこに残るかの話。",
+      "summary": "効果音・BGM・ハプティクス・言語・動きを減らす・ホームの季節——何を保存し、どこに残るかの話。",
       "body": [
-        "設定画面は上から順に、効果音・BGM・ハプティクスのスイッチ、言語の選択、動作軽減のスイッチです。その下で季節テーマ(春・夏・秋・冬)をラジオで選び、最後に情報としてリリースノート・プライバシーポリシー・利用規約・バージョンを置いています。端末に残るのは、この6つの設定と無限挑戦の最高距離、ちょうどこれだけです。",
-        "言語は端末の言語に合わせるか、12言語(韓国語・英語・日本語・繁体字中国語・スペイン語・ポルトガル語(ブラジル)・フランス語・ドイツ語・インドネシア語・タイ語・ベトナム語・トルコ語)から選べます。季節テーマはホーム画面の池の雰囲気だけを変え、盤のルールには触れません。動作軽減をオンにするとボタンと演出が即座に反応するよう短くなり、端末の「動作を減らす」設定にも従います。",
-        "最高距離は無限挑戦でのみ更新される値で、前より遠くへ行ったときだけ保存されます。iOSではこの記録と設定がiCloudで同期され、順位表のスコアとニックネームはGame Centerが担います。Androidでは今は端末内にのみ保存され、クラウド同期も順位表もありません。どちらでも記録を保存できないと「記録を保存できませんでした」と知らせ、そのときもプレーは続きます。"
+        "設定画面は上から順に、効果音・BGM・ハプティクスのスイッチ、言語の選択、動きを減らすスイッチです。その下で季節テーマ(春・夏・秋・冬)をラジオで選び、最後に情報としてリリースノート・プライバシーポリシー・利用規約・バージョンを置いています。端末に残るのは、この6つの設定とエンドレスの最高距離、ちょうどこれだけです。",
+        "言語は端末の言語に合わせるか、12言語(韓国語・英語・日本語・繁体字中国語・スペイン語・ポルトガル語(ブラジル)・フランス語・ドイツ語・インドネシア語・タイ語・ベトナム語・トルコ語)から選べます。季節テーマはホーム画面の池の雰囲気だけを変え、盤のルールには触れません。動きを減らすをオンにするとボタンと演出が即座に反応するよう短くなり、端末の「動きを減らす」設定にも従います。",
+        "最高距離はエンドレスでのみ更新される値で、前より遠くへ行ったときだけ保存されます。iOSではこの記録と設定がiCloudで同期され、順位表のスコアとニックネームはGame Centerが担います。Androidでは今は端末内にのみ保存され、クラウド同期も順位表もありません。どちらでも記録を保存できないと「記録を保存できませんでした」と知らせ、そのときもプレーは続きます。"
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "zh-Hant": {
       "title": "六項設定與最遠距離紀錄",
       "summary": "音效、背景音樂、觸感回饋、語言、減少動態、首頁季節——哪些會被保存，又留在哪裡。",
       "body": [
-        "設定畫面由上而下依序是音效、背景音樂、觸感回饋的開關，接著是語言選擇，然後是「減少動態」開關。再往下用圓鈕選擇季節主題（春、夏、秋、冬），最後在「關於」區放上版本資訊、隱私權政策、服務條款與版本。留在裝置上的，正好就是這六項設定，加上無限挑戰的最遠距離。",
+        "設定畫面由上而下依序是音效、背景音樂、觸感回饋的開關，接著是語言選擇，然後是「減少動態」開關。再往下用圓鈕選擇季節主題（春、夏、秋、冬），最後在「關於」區放上版本資訊、隱私權政策、服務條款與版本。留在裝置上的，正好就是這六項設定，加上無盡挑戰的最遠距離。",
         "語言可選「跟隨裝置語言」及十二種語言（韓文、英文、日文、繁體中文、西班牙文、巴西葡萄牙文、法文、德文、印尼文、泰文、越南文、土耳其文）。季節主題只改變首頁池塘的氣氛，不會動到盤面規則。「減少動態」會縮短按鈕與演出讓它們即時反應，也會跟著裝置的「減少動態」設定。",
-        "最遠距離只有無限挑戰會更新，而且只有在比先前更遠時才儲存。iOS 上這筆紀錄與設定會透過 iCloud 同步，排行榜分數與暱稱則由 Game Center 負責。Android 上目前只存在裝置內，沒有雲端同步也沒有排行榜。無論哪一種，若無法儲存紀錄，App 會提示「無法儲存紀錄」，當下遊戲仍會繼續。"
+        "最遠距離只有無盡挑戰會更新，而且只有在比先前更遠時才儲存。iOS 上這筆紀錄與設定會透過 iCloud 同步，排行榜分數與暱稱則由 Game Center 負責。Android 上目前只存在裝置內，沒有雲端同步也沒有排行榜。無論哪一種，若無法儲存紀錄，App 會提示「無法儲存紀錄」，當下遊戲仍會繼續。"
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "es": {
       "title": "Seis ajustes y tu mejor distancia",
       "summary": "Efectos de sonido, música, hápticos, idioma, movimiento reducido y estación de inicio: qué se guarda y dónde se queda.",
       "body": [
-        "La pantalla de ajustes va de arriba abajo con interruptores para efectos de sonido, música y hápticos, luego el selector de idioma y después el interruptor de movimiento reducido. Más abajo eliges un tema de estación (primavera, verano, otoño, invierno) con botones de opción, y al final un grupo de Información reúne las notas de versión, la política de privacidad, los términos y la versión. Lo que permanece en tu dispositivo es justo estos seis ajustes más tu mejor distancia en el Desafío Infinito.",
+        "La pantalla de ajustes va de arriba abajo con interruptores para efectos de sonido, música y hápticos, luego el selector de idioma y después el interruptor de movimiento reducido. Más abajo eliges un tema de estación (primavera, verano, otoño, invierno) con botones de opción, y al final un grupo de Información reúne las notas de versión, la política de privacidad, los términos y la versión. Lo que permanece en tu dispositivo es justo estos seis ajustes más tu mejor distancia en el Desafío sin fin.",
         "El idioma ofrece Seguir el idioma del dispositivo y doce idiomas (coreano, inglés, japonés, chino tradicional, español, portugués de Brasil, francés, alemán, indonesio, tailandés, vietnamita y turco). El tema de estación solo cambia el ambiente del estanque en la pantalla de inicio y nunca toca las reglas del tablero. El movimiento reducido acorta botones y efectos para que respondan al instante, y además sigue el ajuste de movimiento reducido de tu dispositivo.",
-        "Tu mejor distancia es un valor que solo renueva el Desafío Infinito, y se guarda solo cuando la partida llega más lejos que la anterior. En iOS este registro y tus ajustes se sincronizan con iCloud, mientras que las puntuaciones y los apodos de las clasificaciones los gestiona Game Center. En Android todo se guarda solo en el dispositivo, sin nube ni clasificaciones. En cualquier caso, si un registro no se puede guardar, la app lo avisa y la partida sigue."
+        "Tu mejor distancia es un valor que solo renueva el Desafío sin fin, y se guarda solo cuando la partida llega más lejos que la anterior. En iOS este registro y tus ajustes se sincronizan con iCloud, mientras que las puntuaciones y los apodos de las clasificaciones los gestiona Game Center. En Android todo se guarda solo en el dispositivo, sin nube ni clasificaciones. En cualquier caso, si un registro no se puede guardar, la app lo avisa y la partida sigue."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "pt-BR": {
       "title": "Seis ajustes e sua melhor distância",
       "summary": "Efeitos sonoros, música, resposta tátil, idioma, movimento reduzido e estação inicial: o que é salvo e onde fica.",
       "body": [
-        "A tela de ajustes vai de cima para baixo com interruptores para efeitos sonoros, música e resposta tátil, depois o seletor de idioma e, em seguida, o interruptor de movimento reduzido. Mais abaixo você escolhe um tema de estação (primavera, verão, outono, inverno) com botões de opção, e no fim um grupo de Informações reúne as notas de versão, a política de privacidade, os termos e a versão. O que permanece no seu aparelho são exatamente esses seis ajustes mais a sua melhor distância no Desafio Infinito.",
+        "A tela de ajustes vai de cima para baixo com interruptores para efeitos sonoros, música e resposta tátil, depois o seletor de idioma e, em seguida, o interruptor de movimento reduzido. Mais abaixo você escolhe um tema de estação (primavera, verão, outono, inverno) com botões de opção, e no fim um grupo de Informações reúne as notas de versão, a política de privacidade, os termos e a versão. O que permanece no seu aparelho são exatamente esses seis ajustes mais a sua melhor distância no Desafio infinito.",
         "O idioma oferece Seguir o idioma do aparelho e doze idiomas (coreano, inglês, japonês, chinês tradicional, espanhol, português do Brasil, francês, alemão, indonésio, tailandês, vietnamita e turco). O tema de estação só muda o clima da lagoa na tela inicial e nunca mexe nas regras do tabuleiro. O movimento reduzido encurta botões e efeitos para responderem na hora, e também segue o ajuste de movimento reduzido do seu aparelho.",
-        "Sua melhor distância é um valor que só o Desafio Infinito renova, e só é salvo quando a partida vai mais longe que a anterior. No iOS esse recorde e seus ajustes sincronizam pelo iCloud, enquanto as pontuações e os apelidos das classificações ficam com o Game Center. No Android tudo fica só no aparelho, sem nuvem e sem classificações. De qualquer modo, se um recorde não puder ser salvo, o app avisa e a partida continua."
+        "Sua melhor distância é um valor que só o Desafio infinito renova, e só é salvo quando a partida vai mais longe que a anterior. No iOS esse recorde e seus ajustes sincronizam pelo iCloud, enquanto as pontuações e os apelidos das classificações ficam com o Game Center. No Android tudo fica só no aparelho, sem nuvem e sem classificações. De qualquer modo, se um recorde não puder ser salvo, o app avisa e a partida continua."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "fr": {
       "title": "Six réglages et ta meilleure distance",
@@ -75,63 +75,63 @@
         "La langue propose Suivre la langue de l’appareil et douze langues (coréen, anglais, japonais, chinois traditionnel, espagnol, portugais du Brésil, français, allemand, indonésien, thaï, vietnamien et turc). Le thème de saison ne change que l’ambiance de l’étang sur l’écran d’accueil et ne touche jamais aux règles du plateau. Le mouvement réduit raccourcit les boutons et les effets pour qu’ils réagissent instantanément, et suit aussi le réglage de mouvement réduit de ton appareil.",
         "Ta meilleure distance est une valeur que seul le Défi sans fin renouvelle, et elle n’est enregistrée que lorsque la partie va plus loin que la précédente. Sur iOS, ce record et tes réglages se synchronisent via iCloud, tandis que les scores et pseudos des classements sont gérés par Game Center. Sur Android, tout est stocké uniquement sur l’appareil, sans cloud ni classements. Dans tous les cas, si un record ne peut pas être enregistré, l’app le signale et la partie continue."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "de": {
       "title": "Sechs Einstellungen und deine Bestweite",
       "summary": "Soundeffekte, Musik, Haptik, Sprache, Bewegungsreduzierung und Start-Jahreszeit — was gespeichert wird und wo es bleibt.",
       "body": [
-        "Der Einstellungsbildschirm geht von oben nach unten mit Schaltern für Soundeffekte, Musik und Haptik, dann die Sprachauswahl, dann der Schalter für Bewegungsreduzierung. Darunter wählst du mit Radiofeldern ein Jahreszeitthema (Frühling, Sommer, Herbst, Winter), und am Ende bündelt eine Gruppe „Über“ Versionshinweise, Datenschutzerklärung, Bedingungen und Version. Auf deinem Gerät bleiben genau diese sechs Einstellungen plus deine Bestweite im Endlos-Modus.",
+        "Der Einstellungsbildschirm geht von oben nach unten mit Schaltern für Soundeffekte, Musik und Haptik, dann die Sprachauswahl, dann der Schalter für Bewegungsreduzierung. Darunter wählst du mit Radiofeldern ein Jahreszeitthema (Frühling, Sommer, Herbst, Winter), und am Ende bündelt eine Gruppe „Über“ Versionshinweise, Datenschutzerklärung, Bedingungen und Version. Auf deinem Gerät bleiben genau diese sechs Einstellungen plus deine Bestweite in der Endlos-Herausforderung.",
         "Bei der Sprache gibt es Gerätesprache folgen und zwölf Sprachen (Koreanisch, Englisch, Japanisch, traditionelles Chinesisch, Spanisch, Brasilianisches Portugiesisch, Französisch, Deutsch, Indonesisch, Thai, Vietnamesisch und Türkisch). Das Jahreszeitthema ändert nur die Stimmung des Teichs auf dem Startbildschirm und rührt die Brettregeln nie an. Bewegungsreduzierung verkürzt Tasten und Effekte, damit sie sofort reagieren, und folgt auch der Einstellung zur Bewegungsreduzierung auf deinem Gerät.",
-        "Deine Bestweite ist ein Wert, den nur der Endlos-Modus erneuert, und sie wird nur gespeichert, wenn der Lauf weiter geht als der vorige. Unter iOS synchronisieren dieser Rekord und deine Einstellungen über iCloud, während Ranglistenscores und Spitznamen von Game Center verwaltet werden. Unter Android bleibt alles nur auf dem Gerät, ohne Cloud und ohne Ranglisten. So oder so: Lässt sich ein Rekord nicht speichern, sagt die App es dir und der Lauf geht weiter."
+        "Deine Bestweite ist ein Wert, den nur die Endlos-Herausforderung erneuert, und sie wird nur gespeichert, wenn der Lauf weiter geht als der vorige. Unter iOS synchronisieren dieser Rekord und deine Einstellungen über iCloud, während Ranglistenscores und Spitznamen von Game Center verwaltet werden. Unter Android bleibt alles nur auf dem Gerät, ohne Cloud und ohne Ranglisten. So oder so: Lässt sich ein Rekord nicht speichern, sagt die App es dir und der Lauf geht weiter."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "id": {
       "title": "Enam pengaturan dan jarak terbaikmu",
       "summary": "Efek suara, musik, haptik, bahasa, gerak dikurangi, dan musim beranda — apa yang disimpan, dan di mana tersimpan.",
       "body": [
-        "Layar pengaturan berurutan dari atas ke bawah dengan tombol untuk efek suara, musik, dan haptik, lalu pemilih bahasa, lalu tombol gerak dikurangi. Di bawahnya kamu memilih tema musim (semi, panas, gugur, dingin) dengan tombol radio, dan di akhir grup Tentang memuat catatan rilis, kebijakan privasi, ketentuan, dan versi. Yang tersimpan di perangkatmu tepatnya enam pengaturan ini plus jarak terbaikmu di Tantangan Tanpa Batas.",
+        "Layar pengaturan berurutan dari atas ke bawah dengan tombol untuk efek suara, musik, dan haptik, lalu pemilih bahasa, lalu tombol gerak dikurangi. Di bawahnya kamu memilih tema musim (semi, panas, gugur, dingin) dengan tombol radio, dan di akhir grup Tentang memuat catatan rilis, kebijakan privasi, ketentuan, dan versi. Yang tersimpan di perangkatmu tepatnya enam pengaturan ini plus jarak terbaikmu di Tantangan tanpa akhir.",
         "Bahasa menawarkan Ikuti bahasa perangkat dan dua belas bahasa (Korea, Inggris, Jepang, Tionghoa Tradisional, Spanyol, Portugis Brasil, Prancis, Jerman, Indonesia, Thai, Vietnam, dan Turki). Tema musim hanya mengubah suasana kolam di layar beranda dan tak pernah menyentuh aturan papan. Gerak dikurangi memperpendek tombol dan efek agar merespons seketika, dan juga mengikuti pengaturan gerak dikurangi di perangkatmu.",
-        "Jarak terbaikmu adalah nilai yang hanya diperbarui Tantangan Tanpa Batas, dan hanya disimpan saat permainan lebih jauh dari sebelumnya. Di iOS catatan ini dan pengaturanmu disinkronkan lewat iCloud, sementara skor dan nama panggilan papan peringkat ditangani Game Center. Di Android semuanya disimpan hanya di perangkat, tanpa sinkronisasi awan dan tanpa papan peringkat. Bagaimanapun, jika catatan gagal disimpan, aplikasi memberi tahu dan permainan tetap berlanjut."
+        "Jarak terbaikmu adalah nilai yang hanya diperbarui Tantangan tanpa akhir, dan hanya disimpan saat permainan lebih jauh dari sebelumnya. Di iOS catatan ini dan pengaturanmu disinkronkan lewat iCloud, sementara skor dan nama panggilan papan peringkat ditangani Game Center. Di Android semuanya disimpan hanya di perangkat, tanpa sinkronisasi awan dan tanpa papan peringkat. Bagaimanapun, jika catatan gagal disimpan, aplikasi memberi tahu dan permainan tetap berlanjut."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "th": {
       "title": "หกการตั้งค่าและสถิติระยะไกลสุด",
       "summary": "เอฟเฟกต์เสียง เพลง สัมผัส ภาษา ลดการเคลื่อนไหว และฤดูหน้าแรก — อะไรถูกบันทึก และเก็บไว้ที่ไหน",
       "body": [
-        "หน้าจอตั้งค่าเรียงจากบนลงล่างเป็นสวิตช์เอฟเฟกต์เสียง เพลง และสัมผัส ตามด้วยตัวเลือกภาษา แล้วจึงสวิตช์ลดการเคลื่อนไหว ถัดลงมาเลือกธีมฤดู (ใบไม้ผลิ ฤดูร้อน ใบไม้ร่วง ฤดูหนาว) ด้วยปุ่มตัวเลือก และท้ายสุดกลุ่มเกี่ยวกับรวบรวมบันทึกเวอร์ชัน นโยบายความเป็นส่วนตัว ข้อกำหนด และเวอร์ชัน สิ่งที่เก็บไว้ในเครื่องของคุณก็คือหกการตั้งค่านี้บวกสถิติระยะไกลสุดในโหมดไม่จำกัด",
+        "หน้าจอตั้งค่าเรียงจากบนลงล่างเป็นสวิตช์เอฟเฟกต์เสียง เพลง และสัมผัส ตามด้วยตัวเลือกภาษา แล้วจึงสวิตช์ลดการเคลื่อนไหว ถัดลงมาเลือกธีมฤดู (ใบไม้ผลิ ฤดูร้อน ใบไม้ร่วง ฤดูหนาว) ด้วยปุ่มตัวเลือก และท้ายสุดกลุ่มเกี่ยวกับรวบรวมบันทึกเวอร์ชัน นโยบายความเป็นส่วนตัว ข้อกำหนด และเวอร์ชัน สิ่งที่เก็บไว้ในเครื่องของคุณก็คือหกการตั้งค่านี้บวกสถิติระยะไกลสุดในท้าทายไม่รู้จบ",
         "ภาษามีตัวเลือกตามภาษาของเครื่องและสิบสองภาษา (เกาหลี อังกฤษ ญี่ปุ่น จีนตัวเต็ม สเปน โปรตุเกส(บราซิล) ฝรั่งเศส เยอรมัน อินโดนีเซีย ไทย เวียดนาม และตุรกี) ธีมฤดูเปลี่ยนแค่บรรยากาศสระในหน้าแรก ไม่แตะกติกากระดาน ลดการเคลื่อนไหวจะย่อปุ่มและเอฟเฟกต์ให้ตอบสนองทันที และยังตามการตั้งค่าลดการเคลื่อนไหวของเครื่องคุณด้วย",
-        "ระยะไกลสุดเป็นค่าที่โหมดไม่จำกัดเท่านั้นที่อัปเดต และจะบันทึกเมื่อวิ่งได้ไกลกว่าครั้งก่อนเท่านั้น บน iOS สถิตินี้กับการตั้งค่าของคุณซิงก์ผ่าน iCloud ส่วนคะแนนและชื่อเล่นในตารางอันดับนั้น Game Center ดูแล บน Android ทั้งหมดถูกเก็บไว้ในเครื่องเท่านั้น ไม่มีการซิงก์บนคลาวด์และไม่มีตารางอันดับ ไม่ว่าทางไหน ถ้าบันทึกสถิติไม่ได้ แอปจะแจ้งและเกมยังเล่นต่อ"
+        "ระยะไกลสุดเป็นค่าที่ท้าทายไม่รู้จบเท่านั้นที่อัปเดต และจะบันทึกเมื่อวิ่งได้ไกลกว่าครั้งก่อนเท่านั้น บน iOS สถิตินี้กับการตั้งค่าของคุณซิงก์ผ่าน iCloud ส่วนคะแนนและชื่อเล่นในตารางอันดับนั้น Game Center ดูแล บน Android ทั้งหมดถูกเก็บไว้ในเครื่องเท่านั้น ไม่มีการซิงก์บนคลาวด์และไม่มีตารางอันดับ ไม่ว่าทางไหน ถ้าบันทึกสถิติไม่ได้ แอปจะแจ้งและเกมยังเล่นต่อ"
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "vi": {
       "title": "Sáu cài đặt và kỷ lục quãng đường",
       "summary": "Hiệu ứng âm thanh, nhạc, rung, ngôn ngữ, giảm chuyển động và mùa ở trang chủ — điều gì được lưu, và lưu ở đâu.",
       "body": [
-        "Màn hình cài đặt đi từ trên xuống với các công tắc hiệu ứng âm thanh, nhạc và rung, rồi đến chọn ngôn ngữ, rồi công tắc giảm chuyển động. Bên dưới bạn chọn chủ đề mùa (xuân, hạ, thu, đông) bằng nút chọn, và cuối cùng nhóm Giới thiệu gồm ghi chú phát hành, chính sách bảo mật, điều khoản và phiên bản. Điều lưu lại trên máy bạn đúng bằng sáu cài đặt này cộng kỷ lục quãng đường ở Thử thách Vô hạn.",
+        "Màn hình cài đặt đi từ trên xuống với các công tắc hiệu ứng âm thanh, nhạc và rung, rồi đến chọn ngôn ngữ, rồi công tắc giảm chuyển động. Bên dưới bạn chọn chủ đề mùa (xuân, hạ, thu, đông) bằng nút chọn, và cuối cùng nhóm Giới thiệu gồm ghi chú phát hành, chính sách bảo mật, điều khoản và phiên bản. Điều lưu lại trên máy bạn đúng bằng sáu cài đặt này cộng kỷ lục quãng đường ở Thử thách vô tận.",
         "Ngôn ngữ có mục Theo ngôn ngữ thiết bị và mười hai ngôn ngữ (Hàn, Anh, Nhật, Trung phồn thể, Tây Ban Nha, Bồ Đào Nha (Brazil), Pháp, Đức, Indonesia, Thái, Việt và Thổ Nhĩ Kỳ). Chủ đề mùa chỉ đổi không khí ao ở màn hình chính, không hề đụng đến luật bàn chơi. Giảm chuyển động rút ngắn nút và hiệu ứng để phản hồi tức thì, và cũng theo cài đặt giảm chuyển động trên máy bạn.",
-        "Kỷ lục quãng đường chỉ được Thử thách Vô hạn cập nhật, và chỉ lưu khi ván đi xa hơn ván trước. Trên iOS, kỷ lục này và cài đặt của bạn đồng bộ qua iCloud, còn điểm và biệt danh trên bảng xếp hạng do Game Center xử lý. Trên Android, mọi thứ chỉ lưu trong máy, không có đồng bộ đám mây và không có bảng xếp hạng. Dù thế nào, nếu không lưu được kỷ lục, ứng dụng sẽ báo và ván chơi vẫn tiếp tục."
+        "Kỷ lục quãng đường chỉ được Thử thách vô tận cập nhật, và chỉ lưu khi ván đi xa hơn ván trước. Trên iOS, kỷ lục này và cài đặt của bạn đồng bộ qua iCloud, còn điểm và biệt danh trên bảng xếp hạng do Game Center xử lý. Trên Android, mọi thứ chỉ lưu trong máy, không có đồng bộ đám mây và không có bảng xếp hạng. Dù thế nào, nếu không lưu được kỷ lục, ứng dụng sẽ báo và ván chơi vẫn tiếp tục."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "tr": {
       "title": "Altı ayar ve en iyi mesafen",
       "summary": "Ses efektleri, müzik, dokunsal geri bildirim, dil, hareketi azalt ve ana ekran mevsimi — ne kaydedilir ve nerede kalır.",
       "body": [
-        "Ayarlar ekranı yukarıdan aşağıya ses efektleri, müzik ve dokunsal geri bildirim anahtarları, ardından dil seçici, sonra hareketi azalt anahtarı şeklinde ilerler. Altında radyo düğmeleriyle bir mevsim teması (ilkbahar, yaz, sonbahar, kış) seçersin ve en sonda bir Hakkında grubu sürüm notlarını, gizlilik politikasını, koşulları ve sürümü toplar. Cihazında kalan tam olarak bu altı ayar artı Sonsuz’daki en iyi mesafendir.",
+        "Ayarlar ekranı yukarıdan aşağıya ses efektleri, müzik ve dokunsal geri bildirim anahtarları, ardından dil seçici, sonra hareketi azalt anahtarı şeklinde ilerler. Altında radyo düğmeleriyle bir mevsim teması (ilkbahar, yaz, sonbahar, kış) seçersin ve en sonda bir Hakkında grubu sürüm notlarını, gizlilik politikasını, koşulları ve sürümü toplar. Cihazında kalan tam olarak bu altı ayar artı Sonsuz Meydan Okuma’daki en iyi mesafendir.",
         "Dil, Cihaz dilini izle ve on iki dil (Korece, İngilizce, Japonca, Geleneksel Çince, İspanyolca, Brezilya Portekizcesi, Fransızca, Almanca, Endonezce, Tayca, Vietnamca ve Türkçe) sunar. Mevsim teması yalnızca ana ekrandaki göletin havasını değiştirir, tahta kurallarına hiç dokunmaz. Hareketi azalt, düğmeleri ve efektleri anında tepki verecek şekilde kısaltır ve cihazının hareketi azalt ayarını da izler.",
-        "En iyi mesafen yalnızca Sonsuz’un yenilediği bir değerdir ve yalnızca oyun bir öncekinden daha uzağa gidince kaydedilir. iOS’ta bu kayıt ve ayarların iCloud üzerinden eşitlenir, sıralama tablosu puanları ve takma adlar ise Game Center tarafından yönetilir. Android’de her şey yalnızca cihazda saklanır; bulut eşitleme ve sıralama tablosu yoktur. Her durumda, bir kayıt kaydedilemezse uygulama bunu söyler ve oyun devam eder."
+        "En iyi mesafen yalnızca Sonsuz Meydan Okuma’nın yenilediği bir değerdir ve yalnızca oyun bir öncekinden daha uzağa gidince kaydedilir. iOS’ta bu kayıt ve ayarların iCloud üzerinden eşitlenir, sıralama tablosu puanları ve takma adlar ise Game Center tarafından yönetilir. Android’de her şey yalnızca cihazda saklanır; bulut eşitleme ve sıralama tablosu yoktur. Her durumda, bir kayıt kaydedilemezse uygulama bunu söyler ve oyun devam eder."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     }
   }
 }

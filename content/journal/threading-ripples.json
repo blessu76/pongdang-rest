@@ -9,8 +9,8 @@
         "이 파문을 끊기지 않게 잇는 게 이 게임의 손맛이에요. 연잎에 한 번이라도 발을 디디면 콤보가 0으로 돌아가거든요. 그래서 연꽃이 열린 두 갈래 중 하나를 골라 계속 연꽃만 밟는 길을 찾게 돼요. 처음엔 한 번 열린 꽃을 놓치면 파문이 뚝 끊겨서 아쉬웠고, 익숙해지면 눈이 아니라 손이 먼저 다음 꽃을 기억해요.",
         "점프는 170ms라서, 공중에 떠 있는 동안 다음 착지 칸에서 그다음 줄을 미리 보고 유효한 방향 하나를 예약할 수 있어요. 꽃 착지로 막 피어날 대각선 봉오리도 예약 대상이라, 개화와 예약이 같은 프레임에 겹쳐도 순서가 흔들리지 않게 맞춰 두었어요. 이 규칙 덕분에 파문을 잇는 건 반사가 아니라 미리 정해 두는 일이 돼요."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "en": {
       "title": "How to thread the ripples",
@@ -20,8 +20,8 @@
         "Threading those ripples without a break is the feel of this game. A single step onto a leaf resets the combo to zero. So you learn to pick one of the two opened flowers and keep stepping only on flowers. Early on, missing a flower that just opened cut the ripple short, which stung; once it clicks, your hands remember the next flower before your eyes do.",
         "A jump lasts 170ms, so while you are in the air you can look one row ahead from the pad you will land on and queue a single valid direction. The diagonal bud that a flower landing is about to open can be queued too, so even when the bloom and the queued jump fall in the same frame the order stays firm. Because of that rule, threading the ripples is less a reflex than a decision made in advance."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "ja": {
       "title": "波紋をつないでいく方法",
@@ -31,8 +31,8 @@
         "その波紋を切れずにつないでいくのがこのゲームの手触りです。葉に一度でも足を置くとコンボは0に戻ります。だから開いた2つの花のどちらかを選び、花だけを踏み続ける道を探すことになります。最初は開いたばかりの花を逃すと波紋がぷつりと切れて悔しく、慣れてくると目ではなく手が先に次の花を覚えています。",
         "ジャンプは170msなので、空中にいる間に着地するマスから次の列を先読みし、有効な方向を1つ予約できます。花の着地でこれから開く斜めのつぼみも予約でき、開花と予約が同じフレームに重なっても順番がぶれないよう整えました。このルールのおかげで、波紋をつなぐのは反射ではなく、前もって決めておくことになります。"
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "zh-Hant": {
       "title": "串起水波的方法",
@@ -42,8 +42,8 @@
         "讓這些水波不中斷地串下去，就是這款遊戲的手感。只要踩到荷葉一次，連擊就歸零。於是你會學著挑選綻放兩朵中的一朵，一直只踩蓮花。起初漏掉剛開的花會讓水波啪地斷掉，很扼腕；習慣之後，記住下一朵花的是你的手，而不是眼睛。",
         "跳躍是 170ms，所以在空中時，你能從將落下的那一格先看下一列，預約一個有效方向。花著地時即將綻放的斜向花苞也能預約，即使綻放與預約落在同一格畫面，順序也不會亂。因為這個規則，串水波與其說是反射，不如說是事先做出的決定。"
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "es": {
       "title": "Cómo encadenar las ondas",
@@ -53,8 +53,8 @@
         "Encadenar esas ondas sin cortarlas es el tacto de este juego. Un solo paso sobre una hoja reinicia el combo a cero. Por eso aprendes a elegir una de las dos flores abiertas y a pisar solo flores. Al principio, perder una flor recién abierta cortaba la onda y dolía; cuando encaja, tus manos recuerdan la siguiente flor antes que tus ojos.",
         "El salto dura 170ms, así que mientras estás en el aire puedes mirar una fila más allá desde la casilla donde caerás y encolar una única dirección válida. El capullo diagonal que va a abrir un aterrizaje en flor también se puede encolar, así que incluso cuando la floración y el salto encolado caen en el mismo fotograma el orden se mantiene firme. Gracias a esa regla, encadenar las ondas es menos un reflejo que una decisión tomada de antemano."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "pt-BR": {
       "title": "Como enfiar as ondulações",
@@ -64,8 +64,8 @@
         "Enfiar essas ondulações sem quebra é o tato deste jogo. Um único passo numa folha zera o combo. Por isso você aprende a escolher uma das duas flores abertas e a pisar só em flores. No começo, perder uma flor recém-aberta cortava a ondulação e doía; quando encaixa, suas mãos lembram a próxima flor antes dos seus olhos.",
         "O salto dura 170ms, então enquanto está no ar você pode olhar uma linha à frente a partir da casa onde vai cair e enfileirar uma única direção válida. O botão diagonal que um pouso em flor vai abrir também pode ser enfileirado, então mesmo quando a florada e o salto enfileirado caem no mesmo quadro a ordem se mantém firme. Por causa dessa regra, enfiar as ondulações é menos reflexo do que uma decisão tomada de antemão."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "fr": {
       "title": "Comment enfiler les ondulations",
@@ -75,8 +75,8 @@
         "Enfiler ces ondulations sans coupure, c’est le toucher de ce jeu. Un seul pas sur un nénuphar remet le combo à zéro. Tu apprends donc à choisir l’une des deux fleurs ouvertes et à ne marcher que sur des fleurs. Au début, manquer une fleur tout juste ouverte coupait l’ondulation, ce qui piquait ; une fois que ça clique, tes mains retiennent la fleur suivante avant tes yeux.",
         "Le saut dure 170ms, donc pendant que tu es en l’air tu peux regarder une ligne plus loin depuis la case où tu vas atterrir et mettre en file une seule direction valide. Le bouton en diagonale qu’un atterrissage sur fleur va ouvrir peut aussi être mis en file, si bien que même quand l’éclosion et le saut en file tombent dans la même image, l’ordre reste ferme. Grâce à cette règle, enfiler les ondulations relève moins du réflexe que d’une décision prise à l’avance."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "de": {
       "title": "Wie man die Wellen aneinanderreiht",
@@ -86,8 +86,8 @@
         "Diese Wellen ohne Bruch aneinanderzureihen, ist das Spielgefühl. Ein einziger Tritt auf ein Blatt setzt den Combo auf null. Also lernst du, eine der zwei geöffneten Blüten zu wählen und nur noch auf Blüten zu treten. Anfangs riss eine verpasste, gerade geöffnete Blüte die Welle ab, was wehtat; wenn es sitzt, merken sich deine Hände die nächste Blüte vor deinen Augen.",
         "Ein Sprung dauert 170ms, also kannst du in der Luft vom Feld, auf dem du landen wirst, eine Reihe vorausschauen und eine einzige gültige Richtung einreihen. Die diagonale Knospe, die eine Blütenlandung öffnen wird, lässt sich ebenfalls einreihen, sodass die Reihenfolge auch dann fest bleibt, wenn Blühen und eingereihter Sprung im selben Frame liegen. Dank dieser Regel ist das Aneinanderreihen der Wellen weniger Reflex als eine im Voraus getroffene Entscheidung."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "id": {
       "title": "Cara merangkai riaknya",
@@ -97,19 +97,19 @@
         "Merangkai riak itu tanpa putus adalah rasa permainan ini. Satu langkah saja ke daun mengembalikan kombo ke nol. Maka kamu belajar memilih salah satu dari dua bunga yang terbuka dan hanya menginjak bunga. Awalnya, melewatkan bunga yang baru terbuka memutus riak dan terasa sayang; begitu klop, tanganmu mengingat bunga berikutnya sebelum matamu.",
         "Lompatan berlangsung 170ms, jadi selagi di udara kamu bisa melihat satu baris ke depan dari petak tempatmu akan mendarat dan mengantrekan satu arah yang sah. Kuncup diagonal yang akan dibuka oleh pendaratan bunga juga bisa diantrekan, sehingga meski mekarnya dan lompatan antrean jatuh di bingkai yang sama, urutannya tetap mantap. Karena aturan itu, merangkai riak lebih merupakan keputusan yang dibuat lebih dulu daripada refleks."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "th": {
       "title": "วิธีเชื่อมระลอกน้ำ",
       "summary": "ทุกครั้งที่ลงบนดอกบัว ตุ่มข้าง ๆ จะเปิดทันทีและระลอกกระจาย — กติกาของมือในการรักษาสายกลีบดอก",
       "body": [
-        "การลงบนดอกบัวทำสองอย่างพร้อมกัน คอมโบเพิ่มหนึ่งและคุณได้กลีบเท่านั้น (ต่อ 1, 2, 3 รวมได้ 6 กลีบ) และตุ่มในแถวถัดไปที่ทแยงข้างตำแหน่งที่คุณเพิ่งยืนจะเปิดเป็นดอกทันที เพราะฉะนั้นวินาทีที่คุณเหยียบดอกบัว ทางใหม่สองทางก็เปิด แล้วถ้าเหยียบดอกบัวตรงนั้นอีกครั้ง คอมโบก็ต่อเนื่องเหมือนระลอกที่กระจายออกข้าง",
+        "การลงบนดอกบัวทำสองอย่างพร้อมกัน คอมโบเพิ่มหนึ่งและคุณได้กลีบเท่ากับจำนวนนั้น (ต่อ 1, 2, 3 รวมได้ 6 กลีบ) และตุ่มในแถวถัดไปที่ทแยงข้างตำแหน่งที่คุณเพิ่งยืนจะเปิดเป็นดอกทันที เพราะฉะนั้นวินาทีที่คุณเหยียบดอกบัว ทางใหม่สองทางก็เปิด แล้วถ้าเหยียบดอกบัวตรงนั้นอีกครั้ง คอมโบก็ต่อเนื่องเหมือนระลอกที่กระจายออกข้าง",
         "การเชื่อมระลอกเหล่านี้ไม่ให้ขาดคือสัมผัสของเกมนี้ แค่ก้าวลงบนใบบัวครั้งเดียวคอมโบก็กลับเป็นศูนย์ คุณจึงเรียนรู้ที่จะเลือกดอกที่เปิดไว้สองดอกแล้วเหยียบแต่ดอกบัว ตอนแรกการพลาดดอกที่เพิ่งเปิดทำให้ระลอกขาดและน่าเสียดาย พอเข้าที่แล้ว มือของคุณจะจำดอกถัดไปได้ก่อนตา",
-        "การกระโดดใช้เวลา 170ms ระหว่างลอยอยู่กลางอากาศคุณจึงมองล่วงหน้าหนึ่งแถวจากช่องที่จะลงและจัดคิวทิศทางที่ใช้ได้หนึ่งทิศ ตุ่มทแยงที่จะเปิดจากการลงบนดอกก็จัดคิวได้ด้วย ดังนั้นแม้การบานกับลมกระโดดที่จัดคิวจะเกิดในเฟรมเดียวกัน ลำดับก็ยังมั่นคง ด้วยกติกานี้ การเชื่อมระลอกจึงไม่ใช่ปฏิกิริยาตอบสนอง แต่เป็นการตัดสินใจไว้ล่วงหน้า"
+        "การกระโดดใช้เวลา 170ms ระหว่างลอยอยู่กลางอากาศคุณจึงมองล่วงหน้าหนึ่งแถวจากช่องที่จะลงและจัดคิวทิศทางที่ใช้ได้หนึ่งทิศ ตุ่มทแยงที่จะเปิดจากการลงบนดอกก็จัดคิวได้ด้วย ดังนั้นแม้การบานกับการกระโดดที่จัดคิวจะเกิดในเฟรมเดียวกัน ลำดับก็ยังมั่นคง ด้วยกติกานี้ การเชื่อมระลอกจึงไม่ใช่ปฏิกิริยาตอบสนอง แต่เป็นการตัดสินใจไว้ล่วงหน้า"
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "vi": {
       "title": "Cách nối những vòng sóng",
@@ -119,8 +119,8 @@
         "Nối những vòng sóng ấy không đứt chính là cảm giác của trò chơi này. Chỉ một bước lên lá sen là combo trở về không. Vì thế bạn học cách chọn một trong hai bông hoa vừa mở và chỉ đạp lên hoa. Thuở đầu, bỏ lỡ một bông hoa vừa mở làm vòng sóng đứt phựt, thấy tiếc; khi đã quen, tay bạn nhớ bông hoa kế tiếp trước cả mắt.",
         "Cú nhảy kéo dài 170ms, nên khi đang ở trên không bạn có thể nhìn trước một hàng từ ô mình sắp đáp và xếp hàng một hướng hợp lệ. Nụ chéo mà cú đáp lên hoa sắp mở cũng xếp hàng được, nên dù lúc hoa nở và cú nhảy đã xếp hàng rơi vào cùng khung hình, thứ tự vẫn vững. Nhờ luật đó, nối các vòng sóng không hẳn là phản xạ mà là quyết định đưa ra trước."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "tr": {
       "title": "Dalgaları nasıl birbirine eklersiniz",
@@ -130,8 +130,8 @@
         "Bu dalgaları kopmadan birbirine eklemek, bu oyunun hissi. Bir yaprağa tek bir adım komboyu sıfırlar. Bu yüzden açılan iki çiçekten birini seçip yalnızca çiçeklere basmayı öğrenirsin. Başta, yeni açılan bir çiçeği kaçırmak dalgayı keserdi ve canını yakardı; oturduğunda ise bir sonraki çiçeği gözlerinden önce ellerin hatırlar.",
         "Zıplama 170ms sürer, yani havadayken ineceğin kareden bir sıra ileriye bakıp geçerli tek bir yönü sıraya koyabilirsin. Bir çiçek inişinin açacağı çapraz tomurcuk da sıraya konabilir; böylece çiçeklenme ile sıradaki zıplama aynı kareye denk gelse bile sıra sağlam kalır. Bu kural sayesinde dalgaları birbirine eklemek bir refleks değil, önceden verilen bir karardır."
       ],
-      "copy_review": "pending",
-      "copy_review_date": ""
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     }
   }
 }

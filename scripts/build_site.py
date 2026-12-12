@@ -192,7 +192,8 @@ def journal_index(lang, copy, posts):
 def journal_post(lang, post, asset_urls):
     edition = post["editions"][lang]
     prose = "".join(f'<p>{esc(paragraph)}</p>' for paragraph in edition["body"])
-    figure = f'<figure><img src="{esc(asset_urls[post["image"]])}" alt="{esc(edition["alt"])}"></figure>'
+    image = post.get("image")
+    figure = f'<figure><img src="{esc(asset_urls[image])}" alt="{esc(edition["alt"])}"></figure>' if image else ""
     return detail(edition["title"], edition["summary"], '<div class="prose">' + figure + prose + '</div>')
 
 
@@ -248,8 +249,9 @@ def expected_files():
         "jua-logo.woff", f'jua-logo.woff?v={hashlib.sha256(loaded_assets["jua-logo.woff"]).hexdigest()[:12]}'
     ).encode("utf-8")
     for post in published.values():
-        image = post["image"]
-        loaded_assets[image] = (ROOT / "assets" / image).read_bytes()
+        image = post.get("image")
+        if image:
+            loaded_assets[image] = (ROOT / "assets" / image).read_bytes()
     files = {f"assets/{name}": data for name, data in loaded_assets.items()}
     asset_urls = {
         name: f"/assets/{name}?v={hashlib.sha256(data).hexdigest()[:12]}"
@@ -274,7 +276,8 @@ def expected_files():
             edition = post["editions"][lang]
             structured = journal.blogposting(
                 editions[slug], lang, description=edition["summary"],
-                publisher=seo.org_ref(), image=BASE + asset_urls[post["image"]],
+                publisher=seo.org_ref(),
+                image=BASE + asset_urls[post["image"]] if post.get("image") else None,
             )
             files[route(lang, page)[1:] + "index.html"] = render(
                 lang, page, copy, edition["title"], edition["summary"],
