@@ -45,11 +45,11 @@
       ],
       [
         "Données enregistrées sur ton appareil",
-        "Sur ton appareil, l’app enregistre ta meilleure distance, tes réglages de son, de musique et de vibrations, et ta progression dans les missions."
+        "Sur ton appareil, l’app enregistre ta meilleure distance, tes réglages de son, de musique, de vibrations, de réduction des animations, de langue et de saison d’accueil, et ta progression dans les missions."
       ],
       [
         "Sauvegarde cloud et classements",
-        "Lorsque les services de la plateforme sont connectés, l’app synchronise ta meilleure distance et ta progression (missions, réglages) via iCloud sur iOS ou le service Parties enregistrées de Google Play Jeux sur Android. Ces données de progression restent dans le stockage de ton propre compte iCloud ou Google et ne sont jamais envoyées aux serveurs d’ipe. Les scores de classement et ton pseudo de joueur sont traités par Game Center sur iOS ou Google Play Jeux sur Android, selon la politique de confidentialité de chaque société. D’autres joueurs peuvent voir ton nom de profil de plateforme et tes scores dans les classements. Tu peux désactiver la sauvegarde cloud et les classements en te déconnectant d’iCloud ou de Game Center dans les réglages de l’appareil."
+        "Lorsque les services de la plateforme sont connectés, l’app synchronise ta meilleure distance et tes six réglages (son, musique, vibrations, réduction des animations, langue et saison d’accueil) via iCloud sur iOS. Ces données restent dans le stockage de ton propre compte iCloud et ne sont jamais envoyées aux serveurs d’ipe. Les scores de classement et ton pseudo Game Center sont traités par Game Center sur iOS, selon la politique de confidentialité d’Apple. D’autres joueurs peuvent voir ton pseudo Game Center et tes scores dans les classements. Sur iOS, tu peux désactiver la sauvegarde cloud et les classements en te déconnectant d’iCloud ou de Game Center dans les réglages de l’appareil. Sur Android, pour l’instant l’app enregistre les données uniquement sur ton appareil ; il n’y a ni sauvegarde cloud ni classements, et si nous les ajoutons, nous mettrons à jour cette politique."
       ],
       [
         "Achats intégrés",

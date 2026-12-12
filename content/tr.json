@@ -45,11 +45,11 @@
       ],
       [
         "Cihazında saklanan veriler",
-        "Cihazında uygulama en uzak mesafeni, ses, müzik ve dokunma ayarlarını ve görevlerdeki ilerlemeni saklar."
+        "Cihazında uygulama en uzak mesafeni, ses, müzik, titreşim, hareketi azalt, dil ve giriş mevsimi ayarlarını ve görevlerdeki ilerlemeni saklar."
       ],
       [
         "Bulut kaydı ve sıralama tabloları",
-        "Platform hizmetleri bağlandığında uygulama en iyi mesafeni, görev ve ayar ilerlemeni iOS’ta iCloud veya Android’de Google Play Oyunlar Kayıtlı Oyunlar hizmetiyle eşitler. Bu ilerleme verileri yalnızca kendi iCloud veya Google hesabının depolamasında kalır ve ipe sunucularına asla gönderilmez. Sıralama puanları ve oyuncu takma adın iOS’ta Game Center veya Android’de Google Play Oyunlar tarafından, her şirketin kendi gizlilik politikasına göre işlenir. Diğer oyuncular sıralama tablolarında platform profil adını ve puanlarını görebilir. Cihaz ayarlarından iCloud veya Game Center oturumunu kapatarak bulut kaydını ve sıralama tablolarını kapatabilirsin."
+        "Platform hizmetleri bağlandığında uygulama en iyi mesafeni ve altı ayarını (ses, müzik, titreşim, hareketi azalt, dil ve giriş mevsimi) iOS’ta iCloud ile eşitler. Bu veriler yalnızca kendi iCloud hesabının depolamasında kalır ve ipe sunucularına asla gönderilmez. Sıralama puanları ve Game Center takma adın iOS’ta Game Center tarafından, Apple’ın kendi gizlilik politikasına göre işlenir. Diğer oyuncular sıralama tablolarında Game Center takma adını ve puanlarını görebilir. iOS’ta cihaz ayarlarından iCloud veya Game Center oturumunu kapatarak bulut kaydını ve sıralama tablolarını kapatabilirsin. Android’de ise şu anda uygulama yalnızca cihazında saklar; bulut kaydı veya sıralama tablosu yoktur ve eklersek bu politikayı güncelleriz."
       ],
       [
         "Uygulama içi satın almalar",

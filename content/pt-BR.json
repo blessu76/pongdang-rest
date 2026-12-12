@@ -45,11 +45,11 @@
       ],
       [
         "Dados salvos no seu aparelho",
-        "No aparelho, o app guarda sua melhor distância, suas configurações de som, música e vibração, e seu progresso nas missões."
+        "No aparelho, o app guarda sua melhor distância, suas configurações de som, música, vibração, reduzir movimento, idioma e estação da tela inicial, e seu progresso nas missões."
       ],
       [
         "Salvamento na nuvem e rankings",
-        "Quando os serviços da plataforma estão conectados, o app sincroniza sua melhor distância e o progresso de missões e ajustes pelo iCloud no iOS ou pelo serviço Jogos Salvos do Google Play Games no Android. Esses dados de progresso ficam apenas no armazenamento da sua própria conta do iCloud ou do Google e nunca são enviados aos servidores da ipe. As pontuações de ranking e seu apelido de jogador são tratados pelo Game Center no iOS ou pelo Google Play Games no Android, conforme a política de privacidade de cada empresa. Outros jogadores podem ver seu nome de perfil da plataforma e suas pontuações nos rankings. Você pode desativar o salvamento na nuvem e os rankings saindo do iCloud ou do Game Center nos ajustes do aparelho."
+        "Quando os serviços da plataforma estão conectados, o app sincroniza sua melhor distância e suas seis configurações (som, música, vibração, reduzir movimento, idioma e estação da tela inicial) pelo iCloud no iOS. Esses dados ficam apenas no armazenamento da sua própria conta do iCloud e nunca são enviados aos servidores da ipe. As pontuações de ranking e seu apelido do Game Center são tratados pelo Game Center no iOS, conforme a política de privacidade da Apple. Outros jogadores podem ver seu apelido do Game Center e suas pontuações nos rankings. No iOS, você pode desativar o salvamento na nuvem e os rankings saindo do iCloud ou do Game Center nos ajustes do aparelho. No Android, por enquanto o app guarda os dados apenas no seu aparelho; não há salvamento na nuvem nem rankings, e se adicionarmos, atualizaremos esta política."
       ],
       [
         "Compras no app",

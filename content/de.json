@@ -45,11 +45,11 @@
       ],
       [
         "Auf deinem Gerät gespeicherte Daten",
-        "Auf deinem Gerät speichert die App deine beste Weite, deine Einstellungen für Ton, Musik und Haptik sowie deinen Fortschritt in den Missionen."
+        "Auf deinem Gerät speichert die App deine beste Weite, deine Einstellungen für Ton, Musik, Vibration, Bewegung reduzieren, Sprache und Start-Saison sowie deinen Fortschritt in den Missionen."
       ],
       [
         "Cloud-Speicherung und Ranglisten",
-        "Wenn Plattformdienste verbunden sind, synchronisiert die App deine beste Distanz sowie deinen Fortschritt bei Missionen und Einstellungen über iCloud unter iOS oder den Dienst Gespeicherte Spiele von Google Play Spiele unter Android. Diese Fortschrittsdaten liegen nur im Speicher deines eigenen iCloud- oder Google-Kontos und werden niemals an ipe-Server gesendet. Ranglistenpunkte und dein Spielername werden von Game Center unter iOS oder Google Play Spiele unter Android verarbeitet, nach der Datenschutzrichtlinie des jeweiligen Unternehmens. Andere Spieler können deinen Plattform-Profilnamen und deine Punkte in Ranglisten sehen. Du kannst Cloud-Speicherung und Ranglisten abschalten, indem du dich in den Geräteeinstellungen von iCloud oder Game Center abmeldest."
+        "Wenn Plattformdienste verbunden sind, synchronisiert die App deine beste Distanz und deine sechs Einstellungen (Ton, Musik, Vibration, Bewegung reduzieren, Sprache und Start-Saison) über iCloud unter iOS. Diese Daten liegen nur im Speicher deines eigenen iCloud-Kontos und werden niemals an ipe-Server gesendet. Ranglistenpunkte und dein Game-Center-Name werden von Game Center unter iOS verarbeitet, nach der Datenschutzrichtlinie von Apple. Andere Spieler können deinen Game-Center-Namen und deine Punkte in Ranglisten sehen. Unter iOS kannst du Cloud-Speicherung und Ranglisten abschalten, indem du dich in den Geräteeinstellungen von iCloud oder Game Center abmeldest. Unter Android speichert die App derzeit nur auf deinem Gerät; es gibt weder Cloud-Speicherung noch Ranglisten, und wenn wir sie hinzufügen, aktualisieren wir diese Richtlinie."
       ],
       [
         "In-App-Käufe",
