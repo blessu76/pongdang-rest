@@ -49,7 +49,7 @@
       ],
       [
         "Cloud saves and leaderboards",
-        "When platform services are connected, the app syncs your best records through iCloud on iOS or the Google Play Games Saved Games service on Android. The app submits leaderboard scores separately to Game Center on iOS or Google Play Games on Android. Other players may see your platform profile name and scores on leaderboards."
+        "When platform services are connected, the app syncs your best distance and your mission and settings progress through iCloud on iOS or the Google Play Games Saved Games service on Android. This progress data lives only in your own iCloud or Google account storage and is never sent to ipe servers. Leaderboard scores and your player nickname are handled by Game Center on iOS or Google Play Games on Android, under each company’s own privacy policy. Other players may see your platform profile name and scores on leaderboards. You can turn cloud saves and leaderboards off by signing out of iCloud or Game Center in your device settings."
       ],
       [
         "In-app purchases",

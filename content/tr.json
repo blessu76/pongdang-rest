@@ -49,7 +49,7 @@
       ],
       [
         "Bulut kaydı ve sıralama tabloları",
-        "Platform hizmetleri bağlandığında uygulama en iyi rekorlarını iOS’ta iCloud veya Android’de Google Play Oyunlar Kayıtlı Oyunlar hizmetiyle eşitler. Sıralama puanları ayrıca iOS’ta Game Center’a veya Android’de Google Play Oyunlar’a gönderilir. Diğer oyuncular sıralama tablolarında platform profil adını ve puanlarını görebilir."
+        "Platform hizmetleri bağlandığında uygulama en iyi mesafeni, görev ve ayar ilerlemeni iOS’ta iCloud veya Android’de Google Play Oyunlar Kayıtlı Oyunlar hizmetiyle eşitler. Bu ilerleme verileri yalnızca kendi iCloud veya Google hesabının depolamasında kalır ve ipe sunucularına asla gönderilmez. Sıralama puanları ve oyuncu takma adın iOS’ta Game Center veya Android’de Google Play Oyunlar tarafından, her şirketin kendi gizlilik politikasına göre işlenir. Diğer oyuncular sıralama tablolarında platform profil adını ve puanlarını görebilir. Cihaz ayarlarından iCloud veya Game Center oturumunu kapatarak bulut kaydını ve sıralama tablolarını kapatabilirsin."
       ],
       [
         "Uygulama içi satın almalar",

@@ -49,7 +49,7 @@
       ],
       [
         "Guardado en la nube y clasificaciones",
-        "Cuando se conectan los servicios de la plataforma, la app sincroniza tus mejores récords con iCloud en iOS o con el servicio Juegos guardados de Google Play Games en Android. Los puntos de clasificación se envían aparte a Game Center en iOS o a Google Play Games en Android. Otros jugadores pueden ver tu nombre de perfil de la plataforma y tus puntos en las clasificaciones."
+        "Cuando se conectan los servicios de la plataforma, la app sincroniza tu mejor distancia y el progreso de misiones y ajustes con iCloud en iOS o con el servicio Juegos guardados de Google Play Games en Android. Estos datos de progreso se guardan solo en el almacenamiento de tu propia cuenta de iCloud o Google y nunca se envían a los servidores de ipe. Los puntos de clasificación y tu apodo de jugador los gestionan Game Center en iOS o Google Play Games en Android, según la política de privacidad de cada empresa. Otros jugadores pueden ver tu nombre de perfil de la plataforma y tus puntos en las clasificaciones. Puedes desactivar el guardado en la nube y las clasificaciones cerrando sesión en iCloud o Game Center desde los ajustes del dispositivo."
       ],
       [
         "Compras dentro de la app",

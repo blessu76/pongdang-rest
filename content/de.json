@@ -49,7 +49,7 @@
       ],
       [
         "Cloud-Speicherung und Ranglisten",
-        "Wenn Plattformdienste verbunden sind, synchronisiert die App deine besten Rekorde über iCloud unter iOS oder den Dienst Gespeicherte Spiele von Google Play Spiele unter Android. Ranglistenpunkte werden getrennt an Game Center unter iOS oder Google Play Spiele unter Android übermittelt. Andere Spieler können deinen Plattform-Profilnamen und deine Punkte in Ranglisten sehen."
+        "Wenn Plattformdienste verbunden sind, synchronisiert die App deine beste Distanz sowie deinen Fortschritt bei Missionen und Einstellungen über iCloud unter iOS oder den Dienst Gespeicherte Spiele von Google Play Spiele unter Android. Diese Fortschrittsdaten liegen nur im Speicher deines eigenen iCloud- oder Google-Kontos und werden niemals an ipe-Server gesendet. Ranglistenpunkte und dein Spielername werden von Game Center unter iOS oder Google Play Spiele unter Android verarbeitet, nach der Datenschutzrichtlinie des jeweiligen Unternehmens. Andere Spieler können deinen Plattform-Profilnamen und deine Punkte in Ranglisten sehen. Du kannst Cloud-Speicherung und Ranglisten abschalten, indem du dich in den Geräteeinstellungen von iCloud oder Game Center abmeldest."
       ],
       [
         "In-App-Käufe",

@@ -49,7 +49,7 @@
       ],
       [
         "Salvamento na nuvem e rankings",
-        "Quando os serviços da plataforma estão conectados, o app sincroniza seus melhores recordes pelo iCloud no iOS ou pelo serviço Jogos Salvos do Google Play Games no Android. As pontuações de ranking são enviadas à parte ao Game Center no iOS ou ao Google Play Games no Android. Outros jogadores podem ver seu nome de perfil da plataforma e suas pontuações nos rankings."
+        "Quando os serviços da plataforma estão conectados, o app sincroniza sua melhor distância e o progresso de missões e ajustes pelo iCloud no iOS ou pelo serviço Jogos Salvos do Google Play Games no Android. Esses dados de progresso ficam apenas no armazenamento da sua própria conta do iCloud ou do Google e nunca são enviados aos servidores da ipe. As pontuações de ranking e seu apelido de jogador são tratados pelo Game Center no iOS ou pelo Google Play Games no Android, conforme a política de privacidade de cada empresa. Outros jogadores podem ver seu nome de perfil da plataforma e suas pontuações nos rankings. Você pode desativar o salvamento na nuvem e os rankings saindo do iCloud ou do Game Center nos ajustes do aparelho."
       ],
       [
         "Compras no app",

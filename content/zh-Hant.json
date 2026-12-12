@@ -49,7 +49,7 @@
       ],
       [
         "雲端儲存與排行榜",
-        "連接平台服務後，App 會透過 iOS 的 iCloud 或 Android 的 Google Play 遊戲「儲存的遊戲」同步最佳紀錄。排行榜分數則另外傳送至 iOS 的 Game Center 或 Android 的 Google Play 遊戲。其他玩家可能會在排行榜看到你的平台個人檔案名稱與分數。"
+        "連接平台服務後，App 會透過 iOS 的 iCloud 或 Android 的 Google Play 遊戲「儲存的遊戲」同步最遠距離與任務、設定進度。這些進度資料只保存在你自己的 iCloud 或 Google 帳號儲存空間，不會傳送到 ipe 伺服器。排行榜分數與玩家暱稱由 iOS 的 Game Center 或 Android 的 Google Play 遊戲處理，並依各公司的隱私權政策。其他玩家可能會在排行榜看到你的平台個人檔案名稱與分數。在裝置設定中登出 iCloud 或 Game Center，即可關閉雲端儲存與排行榜。"
       ],
       [
         "App 內購買",

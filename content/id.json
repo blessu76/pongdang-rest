@@ -49,7 +49,7 @@
       ],
       [
         "Penyimpanan awan dan papan peringkat",
-        "Saat layanan platform terhubung, aplikasi menyinkronkan rekor terbaikmu lewat iCloud di iOS atau layanan Game Tersimpan Google Play Games di Android. Skor papan peringkat dikirim terpisah ke Game Center di iOS atau Google Play Games di Android. Pemain lain mungkin melihat nama profil platform dan skormu di papan peringkat."
+        "Saat layanan platform terhubung, aplikasi menyinkronkan jarak terbaikmu serta kemajuan misi dan pengaturan lewat iCloud di iOS atau layanan Game Tersimpan Google Play Games di Android. Data kemajuan ini hanya tersimpan di penyimpanan akun iCloud atau Google milikmu sendiri dan tidak pernah dikirim ke server ipe. Skor papan peringkat dan nama pemainmu ditangani oleh Game Center di iOS atau Google Play Games di Android, sesuai kebijakan privasi masing-masing perusahaan. Pemain lain mungkin melihat nama profil platform dan skormu di papan peringkat. Kamu bisa mematikan penyimpanan awan dan papan peringkat dengan keluar dari iCloud atau Game Center di pengaturan perangkat."
       ],
       [
         "Pembelian dalam aplikasi",
