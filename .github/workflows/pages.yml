@@ -2,6 +2,10 @@ name: Deploy Pongdang to GitHub Pages
 
 on:
   workflow_dispatch:
+  schedule:
+    # 매일 06:05 KST(21:05 UTC) — 저널 date(KST) 예약 글을 그날 공개하려고 다시 빌드·배포한다.
+    # 크론은 UTC 기준. 빌드의 날짜 필터는 시작 시각의 KST 날짜를 쓰므로 06:05 KST 이후 실행이면 그날이 공개된다.
+    - cron: '5 21 * * *'
 
 permissions:
   contents: read
