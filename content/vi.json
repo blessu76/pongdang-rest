@@ -1,0 +1,81 @@
+{
+  "brand": "Pongdang Lối Hoa Sen",
+  "genre": "Phiêu lưu nhảy qua ao",
+  "nav": {
+    "play": "Cách chơi",
+    "journal": "Nhật ký",
+    "privacy": "Chính sách Bảo mật",
+    "terms": "Điều khoản Sử dụng",
+    "menu": "Menu",
+    "footer": "Điều hướng chân trang"
+  },
+  "coming": "Sắp ra mắt",
+  "contact": "Liên hệ",
+  "home": {
+    "tagline": "Nhảy lên lá sen. Thắp sáng lối hoa sen.",
+    "description": "Chạm hai nút chéo để chú ếch nhảy qua những lá sen và hoa sen trôi nổi. Nối hoa để cộng combo và đừng để nước triều đuổi kịp.",
+    "rules_title": "Một lượt chơi diễn ra thế nào",
+    "rules": [
+      [
+        "Nhảy theo đường chéo",
+        "Hai nút lớn đưa ếch sang hàng kế tiếp, sang trái hoặc phải một ô. Chỉ đáp xuống lá và hoa đang mở."
+      ],
+      [
+        "Nối các bông hoa",
+        "Đáp xuống hoa sen sẽ mở nụ ở hàng kế tiếp và thêm cánh hoa. Giữ chuỗi liên tục để tăng combo."
+      ],
+      [
+        "Vượt qua con nước",
+        "Nước triều mỗi lúc một nhanh. Trượt lá là rơi xuống nước — hãy tới đích trước khi nước đuổi kịp."
+      ]
+    ],
+    "launch_title": "Kế hoạch ra mắt",
+    "launch_body": "Khi ra mắt, bạn có thể chơi ba nhiệm vụ tính giờ và chế độ khoảng cách vô tận, không quảng cáo. Chúng tôi đang chuẩn bị bảng xếp hạng và kỷ lục khoảng cách lưu trên thiết bị."
+  },
+  "play": {
+    "description": "Chọn nhiệm vụ tính giờ hoặc thử thách vô tận, rồi chạm các nút chéo để nhảy từ lá này sang lá khác.",
+    "body": "Bản chơi trên web đang được thực hiện. Liên kết cửa hàng sẽ có khi ra mắt."
+  },
+  "privacy": {
+    "description": "Chính sách này giải thích cách ứng dụng Pongdang Lối Hoa Sen và trang web chính thức xử lý dữ liệu.",
+    "sections": [
+      [
+        "Trên trang web này",
+        "Trang web lưu tùy chọn ngôn ngữ trong trình duyệt của bạn. Bạn có thể xóa trong cài đặt trình duyệt. GitHub Pages lưu trữ trang này và ghi lại, lưu địa chỉ IP của khách truy cập trong nhật ký truy cập vì mục đích bảo mật."
+      ],
+      [
+        "Dữ liệu lưu trên thiết bị của bạn",
+        "Trên thiết bị, ứng dụng lưu khoảng cách xa nhất, cài đặt âm thanh, nhạc và rung, cùng tiến độ các nhiệm vụ."
+      ],
+      [
+        "Lưu trên đám mây và bảng xếp hạng",
+        "Khi dịch vụ của nền tảng được kết nối, ứng dụng đồng bộ kỷ lục tốt nhất qua iCloud trên iOS hoặc dịch vụ Trò chơi đã lưu của Google Play Trò chơi trên Android. Điểm bảng xếp hạng được gửi riêng tới Game Center trên iOS hoặc Google Play Trò chơi trên Android. Người chơi khác có thể thấy tên hồ sơ nền tảng và điểm của bạn trên bảng xếp hạng."
+      ],
+      [
+        "Mua trong ứng dụng",
+        "Nếu trò chơi có gói tùy chọn, App Store hoặc Google Play xử lý thanh toán và lưu hồ sơ mua. Ứng dụng kiểm tra trạng thái mua để mở khóa hoặc khôi phục. Số thẻ không được gửi đến ipe Studio."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "Các điều khoản này áp dụng cho ứng dụng Pongdang Lối Hoa Sen và trang web chính thức do ipe Studio cung cấp.",
+    "sections": [
+      [
+        "Chơi trò chơi",
+        "Bạn có thể chơi cho mục đích cá nhân, miễn phí và không quảng cáo. Đừng thao túng kỷ lục bảng xếp hạng hay gây trở ngại cho người chơi khác."
+      ],
+      [
+        "Dịch vụ nền tảng",
+        "Lưu trên đám mây, bảng xếp hạng và mua hàng tuân theo điều khoản của nền tảng tương ứng. Xem Chính sách Bảo mật để biết cách xử lý dữ liệu."
+      ],
+      [
+        "Thay đổi",
+        "Chúng tôi có thể cập nhật trò chơi và các điều khoản này. Tiếp tục sử dụng sau khi cập nhật nghĩa là bạn chấp nhận phiên bản hiện hành. Quyền lợi hợp pháp của người tiêu dùng vẫn được áp dụng."
+      ]
+    ]
+  },
+  "journal": {
+    "description": "Ghi chú về luật chơi và các lựa chọn thiết kế của Pongdang Lối Hoa Sen.",
+    "empty": "Câu chuyện phát triển đầu tiên đang được chuẩn bị."
+  }
+}

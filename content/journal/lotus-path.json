@@ -1,0 +1,149 @@
+{
+  "image": "lotus-path-ios-menu.webp",
+  "editions": {
+    "ko": {
+      "title": "물결을 세던 밤",
+      "summary": "연잎을 퐁당 건너는 첫 제작기 — 두 대각선 버튼과 차오르는 물결을 맞추기까지.",
+      "alt": "퐁당 연꽃길 iOS 빌드의 모드 선택 화면",
+      "body": [
+        "퐁당 연꽃길은 5열 연못에서 시작합니다. 개구리는 두 대각선 버튼으로 다음 줄의 한 칸 왼쪽이나 오른쪽으로 뛰고, 열린 연잎과 연꽃 위에 착지하면 거리가 하나 늘어요.",
+        "가장 오래 붙잡은 숫자는 물결의 속도였어요. 시작할 때는 느긋하다가 60초쯤에 두 배 넘게 빨라지도록 1 + 1.6 × (1 − e^(−t/44))를 쓰고, 착지할 때마다 물결이 최소 세 줄 반 뒤까지 따라오게 했습니다. 마감 직전 착지와 물결 판정이 같은 프레임에 겹쳐도 순서가 흔들리지 않도록 정리하는 데 며칠이 걸렸어요.",
+        "연꽃에 착지하면 다음 줄의 바로 양 대각선 봉오리가 즉시 열리고 꽃잎이 쌓입니다. 공중에서 다음 입력을 미리 예약해 두는 규칙 덕분에, 꽃이 열리는 순간 이미 다음 점프가 준비돼 있어요. 이 리듬이 잡히면 손이 먼저 다음 발판을 기억합니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "en": {
+      "title": "The night we tuned the tide",
+      "summary": "How the first build of the lotus-hopping pond came together: two diagonal buttons and a rising tide.",
+      "alt": "Mode selection screen of the Pongdang Lotus Path iOS build",
+      "body": [
+        "Pongdang Lotus Path starts on a five-column pond. Two diagonal buttons send the frog to the next row, one pad left or right, and landing on an open lily pad or lotus adds one step to your distance.",
+        "The number we held onto longest was the speed of the tide. It begins unhurried, then more than doubles around 60 seconds using 1 + 1.6 × (1 − e^(−t/44)), and after every landing the tide closes to at least three and a half rows behind you. Making a landing and the tide check resolve cleanly in the same frame, in a fixed order, took several days.",
+        "Landing on a lotus opens the buds on the next row immediately and stacks petals. Because a mid-air input is queued as your next move, the moment a flower opens the following jump is already prepared. Once that rhythm clicks, your hands remember the next pad before you do."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "ja": {
+      "title": "波の速さを合わせた夜",
+      "summary": "蓮の葉をポンと渡る最初の制作記 — 2つの斜めボタンと迫る波をどう合わせたか。",
+      "alt": "ポンダン 蓮の小道 iOSビルドのモード選択画面",
+      "body": [
+        "ポンダン 蓮の小道は5列の池から始まります。2つの斜めボタンでカエルは次の列へ1マス左か右に跳び、開いた葉や花に着地すると距離が1つ増えます。",
+        "いちばん長く悩んだ数字は波の速さでした。最初はゆっくりで、60秒あたりで2倍以上に速くなるよう 1 + 1.6 × (1 − e^(−t/44)) を使い、着地のたびに波が少なくとも3列半後ろまで迫るようにしました。着地と波の判定が同じフレームで重なっても順番がぶれないよう整えるのに数日かかりました。",
+        "蓮の花に着地すると、次の列の斜めのつぼみがすぐ開いて花びらが積み上がります。空中で次の入力を予約できるので、花が開く瞬間にはもう次のジャンプが用意されています。このリズムが決まると、手が先に次の葉を覚えています。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "zh-Hant": {
+      "title": "調整水波的那一夜",
+      "summary": "蹦過荷葉的第一篇製作記——兩個斜向按鈕與漲起的水波如何磨合。",
+      "alt": "砰咚 蓮花小徑 iOS 版本的選單畫面",
+      "body": [
+        "砰咚 蓮花小徑從五欄的池塘開始。兩個斜向按鈕讓青蛙跳到下一列，往左或往右一格，落在張開的荷葉或蓮花上就會讓距離加一。",
+        "我們琢磨最久的數字是水波的速度。它一開始從容，約 60 秒時會加快超過一倍，用的是 1 + 1.6 × (1 − e^(−t/44))，而每次著地後水波都會追到至少三列半之後。要讓著地與水波判定在同一格畫面裡乾淨地依固定順序結算，花了好幾天。",
+        "落在蓮花上會立刻打開下一列兩側的花苞並堆疊花瓣。因為空中輸入會排成下一步，花開的瞬間下一跳就已經準備好了。這個節奏一旦對上，手會比你先記住下一片荷葉。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "es": {
+      "title": "La noche que afinamos la marea",
+      "summary": "La primera historia de desarrollo del salto entre lotos: dos botones diagonales y una marea que sube.",
+      "alt": "Pantalla de selección de modo de la versión iOS de Pongdang Sendero de Loto",
+      "body": [
+        "Pongdang Sendero de Loto empieza en un estanque de cinco columnas. Dos botones diagonales llevan a la rana a la fila siguiente, una casilla a la izquierda o a la derecha, y aterrizar en una hoja o flor abierta suma un paso a tu distancia.",
+        "El número que más tiempo nos costó fue la velocidad de la marea. Empieza tranquila y se más que duplica hacia los 60 segundos con 1 + 1,6 × (1 − e^(−t/44)); tras cada aterrizaje la marea se cierra hasta al menos tres filas y media por detrás. Conseguir que el aterrizaje y la comprobación de la marea se resolvieran en el mismo fotograma y en un orden fijo nos llevó varios días.",
+        "Aterrizar en un loto abre al instante los capullos de la fila siguiente y acumula pétalos. Como la entrada en el aire se encola como tu siguiente movimiento, en el momento en que se abre una flor el salto ya está preparado. Cuando ese ritmo encaja, tus manos recuerdan la siguiente hoja antes que tú."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "pt-BR": {
+      "title": "A noite em que ajustamos a maré",
+      "summary": "A primeira história de desenvolvimento do salto entre lótus: dois botões diagonais e a maré que sobe.",
+      "alt": "Tela de seleção de modo da versão iOS de Pongdang Trilha de Lótus",
+      "body": [
+        "Pongdang Trilha de Lótus começa numa lagoa de cinco colunas. Dois botões diagonais levam o sapo à linha seguinte, uma casa à esquerda ou à direita, e aterrissar numa folha ou flor aberta soma um passo à sua distância.",
+        "O número que mais demoramos a acertar foi a velocidade da maré. Ela começa tranquila e mais que dobra por volta dos 60 segundos com 1 + 1,6 × (1 − e^(−t/44)); após cada aterrissagem a maré se aproxima até pelo menos três linhas e meia atrás de você. Fazer o aterrissar e a checagem da maré resolverem no mesmo quadro, numa ordem fixa, levou vários dias.",
+        "Aterrissar num lótus abre na hora os botões da linha seguinte e acumula pétalas. Como a entrada no ar entra na fila como seu próximo movimento, no instante em que uma flor abre o salto já está pronto. Quando esse ritmo encaixa, suas mãos lembram a próxima folha antes de você."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "fr": {
+      "title": "La nuit où nous avons réglé la marée",
+      "summary": "La première histoire de développement du saut entre lotus : deux boutons en diagonale et une marée montante.",
+      "alt": "Écran de sélection de mode de la version iOS de Pongdang Sentier de Lotus",
+      "body": [
+        "Pongdang Sentier de Lotus commence sur un étang de cinq colonnes. Deux boutons en diagonale envoient la grenouille à la ligne suivante, une case à gauche ou à droite, et atterrir sur un nénuphar ou une fleur ouverte ajoute un pas à ta distance.",
+        "Le chiffre qui nous a occupés le plus longtemps, c’est la vitesse de la marée. Elle commence sans hâte, puis plus que double vers 60 secondes grâce à 1 + 1,6 × (1 − e^(−t/44)) ; après chaque atterrissage, la marée se rapproche à au moins trois lignes et demie derrière toi. Faire en sorte que l’atterrissage et le contrôle de la marée se règlent dans la même image, dans un ordre fixe, a pris plusieurs jours.",
+        "Atterrir sur un lotus ouvre aussitôt les boutons de la ligne suivante et empile les pétales. Comme une entrée en l’air est mise en file comme ton coup suivant, à l’instant où une fleur s’ouvre le saut suivant est déjà prêt. Quand ce rythme prend, tes mains retiennent le prochain nénuphar avant toi."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "de": {
+      "title": "Die Nacht, in der wir die Flut abgestimmt haben",
+      "summary": "Die erste Entwicklungsgeschichte des Lotus-Hüpfens: zwei diagonale Tasten und eine steigende Flut.",
+      "alt": "Modusauswahl der iOS-Version von Pongdang Lotuspfad",
+      "body": [
+        "Pongdang Lotuspfad beginnt auf einem Teich mit fünf Spalten. Zwei diagonale Tasten bringen den Frosch in die nächste Reihe, ein Feld nach links oder rechts, und eine Landung auf einem offenen Seerosenblatt oder einer Blüte zählt einen Schritt zur Weite.",
+        "Die Zahl, an der wir am längsten saßen, war die Geschwindigkeit der Flut. Sie beginnt gemächlich und mehr als verdoppelt sich um die 60 Sekunden mit 1 + 1,6 × (1 − e^(−t/44)); nach jeder Landung rückt die Flut bis auf mindestens dreieinhalb Reihen hinter dich heran. Landung und Flutprüfung sauber im selben Frame in fester Reihenfolge aufzulösen, kostete mehrere Tage.",
+        "Eine Landung auf einer Lotusblüte öffnet sofort die Knospen der nächsten Reihe und stapelt Blütenblätter. Weil eine Eingabe in der Luft als nächster Zug eingereiht wird, ist in dem Moment, in dem eine Blüte aufgeht, der nächste Sprung schon vorbereitet. Wenn dieser Rhythmus sitzt, merken sich deine Hände das nächste Blatt vor dir."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "id": {
+      "title": "Malam kami menyetel air pasang",
+      "summary": "Kisah pengembangan pertama lompat antar teratai: dua tombol diagonal dan air pasang yang naik.",
+      "alt": "Layar pemilihan mode versi iOS Pongdang Jalur Teratai",
+      "body": [
+        "Pongdang Jalur Teratai dimulai di kolam lima kolom. Dua tombol diagonal mengirim katak ke baris berikutnya, satu petak ke kiri atau ke kanan, dan mendarat di daun atau bunga yang terbuka menambah satu langkah pada jarakmu.",
+        "Angka yang paling lama kami pegang adalah kecepatan air pasang. Ia mulai santai lalu lebih dari dua kali lipat sekitar 60 detik memakai 1 + 1,6 × (1 − e^(−t/44)); setelah tiap pendaratan air pasang menyusul hingga setidaknya tiga setengah baris di belakangmu. Membuat pendaratan dan pemeriksaan air pasang selesai bersih di bingkai yang sama, dengan urutan tetap, memakan beberapa hari.",
+        "Mendarat di bunga teratai langsung membuka kuncup di baris berikutnya dan menumpuk kelopak. Karena masukan di udara masuk antrean sebagai langkah berikutnya, saat bunga terbuka lompatan berikutnya sudah siap. Begitu ritme ini klik, tanganmu mengingat petak berikutnya sebelum kamu."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "th": {
+      "title": "คืนที่เราปรับความเร็วของน้ำ",
+      "summary": "เรื่องราวการพัฒนาครั้งแรกของการกระโดดข้ามใบบัว สองปุ่มทแยงและน้ำที่ค่อย ๆ ขึ้น",
+      "alt": "หน้าจอเลือกโหมดของเวอร์ชัน iOS โป๊งดัง เส้นทางดอกบัว",
+      "body": [
+        "โป๊งดัง เส้นทางดอกบัวเริ่มที่สระห้าคอลัมน์ ปุ่มทแยงสองปุ่มพากบไปแถวถัดไป ซ้ายหรือขวาหนึ่งช่อง และการลงบนใบบัวหรือดอกที่เปิดอยู่จะเพิ่มระยะทางหนึ่งก้าว",
+        "ตัวเลขที่เราจับอยู่นานที่สุดคือความเร็วของน้ำ มันเริ่มเรื่อย ๆ แล้วเร็วขึ้นกว่าสองเท่าช่วง 60 วินาทีด้วยสูตร 1 + 1.6 × (1 − e^(−t/44)) หลังลงแต่ละครั้งน้ำจะไล่มาใกล้จนเหลืออย่างน้อยสามแถวครึ่งด้านหลัง การทำให้การลงกับการตรวจน้ำตัดสินจบในเฟรมเดียวกันตามลำดับที่แน่นอนใช้เวลาหลายวัน",
+        "การลงบนดอกบัวจะเปิดตุ่มในแถวถัดไปทันทีและเพิ่มกลีบ เพราะการกดกลางอากาศถูกจัดคิวเป็นตาถัดไป พอดอกบัวบาน การกระโดดครั้งต่อไปก็พร้อมแล้ว พอจับจังหวะนี้ได้ มือของคุณจะจำใบถัดไปได้ก่อนตัวคุณเอง"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "vi": {
+      "title": "Đêm chúng tôi chỉnh con nước",
+      "summary": "Câu chuyện phát triển đầu tiên của trò nhảy qua lá sen: hai nút chéo và con nước dâng.",
+      "alt": "Màn hình chọn chế độ của bản iOS Pongdang Lối Hoa Sen",
+      "body": [
+        "Pongdang Lối Hoa Sen bắt đầu ở ao năm cột. Hai nút chéo đưa ếch sang hàng kế tiếp, sang trái hoặc phải một ô, và đáp xuống lá sen hay hoa đang mở sẽ cộng một bước vào khoảng cách của bạn.",
+        "Con số chúng tôi giữ lâu nhất là tốc độ con nước. Nó bắt đầu thong thả rồi nhanh hơn gấp đôi quanh mốc 60 giây bằng 1 + 1,6 × (1 − e^(−t/44)); sau mỗi lần đáp, nước khép lại chỉ còn cách ít nhất ba hàng rưỡi phía sau. Để việc đáp và việc kiểm tra nước xử lý gọn trong cùng một khung hình theo thứ tự cố định mất vài ngày.",
+        "Đáp xuống hoa sen mở ngay các nụ ở hàng kế tiếp và xếp thêm cánh. Vì thao tác giữa không trung được xếp hàng làm nước đi kế tiếp, ngay khi một bông hoa mở thì cú nhảy sau đã sẵn sàng. Khi nhịp này khớp, tay bạn nhớ lá kế tiếp trước cả bạn."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "tr": {
+      "title": "Suyu ayarladığımız gece",
+      "summary": "Nilüferden nilüfere zıplamanın ilk geliştirme hikâyesi: iki çapraz düğme ve yükselen su.",
+      "alt": "Pongdang Nilüfer Yolu iOS sürümünün mod seçim ekranı",
+      "body": [
+        "Pongdang Nilüfer Yolu beş sütunlu bir gölette başlar. İki çapraz düğme kurbağayı bir sonraki sıraya, bir kare sola ya da sağa gönderir; açık bir nilüfer yaprağına ya da çiçeğe konmak mesafene bir adım ekler.",
+        "En uzun uğraştığımız sayı suyun hızıydı. Yavaş başlar, 60 saniye civarında 1 + 1,6 × (1 − e^(−t/44)) ile iki katından fazlasına çıkar; her inişten sonra su en az üç buçuk sıra geriye kadar yaklaşır. İnişin ve su denetiminin aynı karede, sabit bir sırayla temiz sonuçlanmasını sağlamak birkaç gün sürdü.",
+        "Bir nilüfere konmak bir sonraki sıradaki tomurcukları hemen açar ve taç yaprakları biriktirir. Havadaki giriş bir sonraki hamlen olarak sıraya girdiği için, bir çiçek açıldığı anda sıradaki zıplama çoktan hazırdır. Bu ritim oturunca elleriniz sıradaki yaprağı sizden önce hatırlar."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    }
+  }
+}

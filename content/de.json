@@ -1,0 +1,81 @@
+{
+  "brand": "Pongdang Lotuspfad",
+  "genre": "Teich-Hüpfabenteuer",
+  "nav": {
+    "play": "Spielanleitung",
+    "journal": "Journal",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen",
+    "menu": "Menü",
+    "footer": "Fußzeilen-Navigation"
+  },
+  "coming": "Demnächst",
+  "contact": "Kontakt",
+  "home": {
+    "tagline": "Hüpf über die Seerosen. Erleuchte den Lotuspfad.",
+    "description": "Tippe die beiden diagonalen Tasten, um deinen Frosch über treibende Seerosen und Lotusblüten springen zu lassen. Verkette Blüten für Kombos und bleib der steigenden Flut voraus.",
+    "rules_title": "So läuft eine Runde",
+    "rules": [
+      [
+        "Diagonal springen",
+        "Zwei große Tasten bringen deinen Frosch in die nächste Reihe, ein Feld nach links oder rechts. Lande nur auf offenen Blättern und Blüten."
+      ],
+      [
+        "Blüten verketten",
+        "Landest du auf einer Lotusblüte, öffnen sich die Knospen der nächsten Reihe und Blütenblätter kommen hinzu. Halte die Kette am Leben, um die Kombo zu erhöhen."
+      ],
+      [
+        "Der Flut entkommen",
+        "Die Flut wird mit der Zeit schneller. Verfehlst du ein Blatt, landest du im Wasser – erreiche das Ziel, bevor die Flut dich einholt."
+      ]
+    ],
+    "launch_title": "Veröffentlichungsplan",
+    "launch_body": "Zum Start kannst du drei zeitbegrenzte Missionen und einen endlosen Distanzmodus ohne Werbung spielen. Wir bereiten Ranglisten und einen auf deinem Gerät gespeicherten Weitenrekord vor."
+  },
+  "play": {
+    "description": "Wähle eine zeitbegrenzte Mission oder die Endlos-Herausforderung und tippe dann die diagonalen Tasten, um von Blatt zu Blatt zu springen.",
+    "body": "Das Web-Spiel ist in Arbeit. Store-Links werden zum Start verfügbar sein."
+  },
+  "privacy": {
+    "description": "Diese Erklärung beschreibt, wie die App Pongdang Lotuspfad und ihre offizielle Website mit Daten umgehen.",
+    "sections": [
+      [
+        "Auf dieser Website",
+        "Die Website speichert deine Sprachauswahl in deinem Browser. Du kannst sie in den Browsereinstellungen löschen. GitHub Pages hostet diese Website und protokolliert und speichert die IP-Adressen der Besucher aus Sicherheitsgründen in Zugriffsprotokollen."
+      ],
+      [
+        "Auf deinem Gerät gespeicherte Daten",
+        "Auf deinem Gerät speichert die App deine beste Weite, deine Einstellungen für Ton, Musik und Haptik sowie deinen Fortschritt in den Missionen."
+      ],
+      [
+        "Cloud-Speicherung und Ranglisten",
+        "Wenn Plattformdienste verbunden sind, synchronisiert die App deine besten Rekorde über iCloud unter iOS oder den Dienst Gespeicherte Spiele von Google Play Spiele unter Android. Ranglistenpunkte werden getrennt an Game Center unter iOS oder Google Play Spiele unter Android übermittelt. Andere Spieler können deinen Plattform-Profilnamen und deine Punkte in Ranglisten sehen."
+      ],
+      [
+        "In-App-Käufe",
+        "Bietet das Spiel ein optionales Paket an, wickeln der App Store oder Google Play die Zahlung ab und bewahren die Kaufdaten auf. Die App prüft den Kaufstatus, um es freizuschalten oder wiederherzustellen. Kartennummern werden nicht an ipe Studio übermittelt."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "Diese Bedingungen gelten für die von ipe Studio bereitgestellte App Pongdang Lotuspfad und ihre offizielle Website.",
+    "sections": [
+      [
+        "Das Spiel spielen",
+        "Du kannst es für den persönlichen Gebrauch kostenlos und ohne Werbung spielen. Manipuliere keine Ranglistendaten und störe die Nutzung des Spiels durch andere Spieler nicht."
+      ],
+      [
+        "Plattformdienste",
+        "Cloud-Speicherung, Ranglisten und Käufe unterliegen den Bedingungen der jeweiligen Plattform. Wie Daten verarbeitet werden, steht in der Datenschutzerklärung."
+      ],
+      [
+        "Änderungen",
+        "Wir können das Spiel und diese Bedingungen aktualisieren. Die weitere Nutzung nach einem Update gilt als Zustimmung zur aktuellen Version. Deine gesetzlichen Verbraucherrechte bleiben bestehen."
+      ]
+    ]
+  },
+  "journal": {
+    "description": "Notizen zu den Regeln und Designentscheidungen hinter Pongdang Lotuspfad.",
+    "empty": "Die erste Entwicklungsgeschichte ist in Arbeit."
+  }
+}

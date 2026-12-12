@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pongdang.ipe.rest/sitemap.xml

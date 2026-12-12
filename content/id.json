@@ -1,0 +1,81 @@
+{
+  "brand": "Pongdang Jalur Teratai",
+  "genre": "Petualangan Melompat di Kolam",
+  "nav": {
+    "play": "Cara bermain",
+    "journal": "Jurnal",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Ketentuan Penggunaan",
+    "menu": "Menu",
+    "footer": "Navigasi kaki"
+  },
+  "coming": "Segera hadir",
+  "contact": "Kontak",
+  "home": {
+    "tagline": "Lompati daun teratai. Nyalakan jalur teratai.",
+    "description": "Ketuk dua tombol diagonal untuk melompatkan katak melintasi daun dan bunga teratai yang mengapung. Rangkai bunga untuk kombo dan jangan sampai tersusul air pasang.",
+    "rules_title": "Alur satu babak",
+    "rules": [
+      [
+        "Lompat diagonal",
+        "Dua tombol besar mengirim katakmu ke baris berikutnya, satu petak ke kiri atau ke kanan. Mendarat hanya di daun dan bunga yang terbuka."
+      ],
+      [
+        "Rangkai bunganya",
+        "Mendarat di bunga teratai membuka kuncup di baris berikutnya dan menambah kelopak. Jaga rangkaian untuk menaikkan kombo."
+      ],
+      [
+        "Kalahkan air pasang",
+        "Air pasang makin cepat seiring waktu. Salah petak berarti jatuh ke air — capai tujuan sebelum air menyusul."
+      ]
+    ],
+    "launch_title": "Rencana rilis",
+    "launch_body": "Saat rilis kamu bisa memainkan tiga misi berwaktu dan mode jarak tanpa batas, tanpa iklan. Kami menyiapkan papan peringkat dan rekor jarak terjauh yang disimpan di perangkatmu."
+  },
+  "play": {
+    "description": "Pilih misi berwaktu atau tantangan tanpa batas, lalu ketuk tombol diagonal untuk melompat dari petak ke petak.",
+    "body": "Versi web sedang disiapkan. Tautan toko akan tersedia saat rilis."
+  },
+  "privacy": {
+    "description": "Kebijakan ini menjelaskan bagaimana aplikasi Pongdang Jalur Teratai dan situs resminya menangani data.",
+    "sections": [
+      [
+        "Di situs ini",
+        "Situs menyimpan preferensi bahasamu di peramban. Kamu bisa menghapusnya di pengaturan peramban. GitHub Pages menghosting situs ini serta mencatat dan menyimpan alamat IP pengunjung di log akses untuk keamanan."
+      ],
+      [
+        "Data yang disimpan di perangkatmu",
+        "Di perangkatmu, aplikasi menyimpan jarak terjauh, pengaturan suara, musik, dan getaran, serta kemajuan misimu."
+      ],
+      [
+        "Penyimpanan awan dan papan peringkat",
+        "Saat layanan platform terhubung, aplikasi menyinkronkan rekor terbaikmu lewat iCloud di iOS atau layanan Game Tersimpan Google Play Games di Android. Skor papan peringkat dikirim terpisah ke Game Center di iOS atau Google Play Games di Android. Pemain lain mungkin melihat nama profil platform dan skormu di papan peringkat."
+      ],
+      [
+        "Pembelian dalam aplikasi",
+        "Jika game menawarkan paket opsional, App Store atau Google Play memproses pembayaran dan menyimpan catatan pembelian. Aplikasi memeriksa status pembelian untuk membuka atau memulihkannya. Nomor kartu tidak dikirim ke ipe Studio."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "Ketentuan ini berlaku untuk aplikasi Pongdang Jalur Teratai dan situs resminya yang disediakan ipe Studio.",
+    "sections": [
+      [
+        "Memainkan game",
+        "Kamu boleh memainkannya untuk keperluan pribadi, gratis, dan tanpa iklan. Jangan memanipulasi catatan papan peringkat atau mengganggu penggunaan game oleh pemain lain."
+      ],
+      [
+        "Layanan platform",
+        "Penyimpanan awan, papan peringkat, dan pembelian mengikuti ketentuan platform terkait. Lihat Kebijakan Privasi untuk cara data ditangani."
+      ],
+      [
+        "Perubahan",
+        "Kami dapat memperbarui game dan ketentuan ini. Terus memakainya setelah pembaruan berarti kamu menerima versi saat ini. Hak konsumen menurut hukum tetap berlaku."
+      ]
+    ]
+  },
+  "journal": {
+    "description": "Catatan tentang aturan dan pilihan desain di balik Pongdang Jalur Teratai.",
+    "empty": "Cerita pengembangan pertama sedang disiapkan."
+  }
+}

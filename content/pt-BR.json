@@ -1,0 +1,81 @@
+{
+  "brand": "Pongdang Trilha de Lótus",
+  "genre": "Aventura de saltos na lagoa",
+  "nav": {
+    "play": "Como jogar",
+    "journal": "Diário",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Uso",
+    "menu": "Menu",
+    "footer": "Navegação do rodapé"
+  },
+  "coming": "Em breve",
+  "contact": "Contato",
+  "home": {
+    "tagline": "Pule as vitórias-régias. Acenda a trilha de lótus.",
+    "description": "Toque nos dois botões diagonais para saltar com o sapo entre folhas e flores flutuantes. Encadeie flores para somar combos e não deixe a maré te alcançar.",
+    "rules_title": "Como funciona uma rodada",
+    "rules": [
+      [
+        "Salte na diagonal",
+        "Dois botões grandes levam o sapo à próxima linha, uma casa à esquerda ou à direita. Aterrisse só em folhas e flores abertas."
+      ],
+      [
+        "Encadeie as flores",
+        "Aterrissar em um lótus abre os botões da linha seguinte e soma pétalas. Mantenha a sequência para subir o combo."
+      ],
+      [
+        "Fuja da maré",
+        "A maré fica mais rápida com o tempo. Se errar uma folha, você cai na água: chegue à meta antes que ela te alcance."
+      ]
+    ],
+    "launch_title": "Planos de lançamento",
+    "launch_body": "No lançamento você poderá jogar três missões com tempo e um modo infinito de distância, sem anúncios. Estamos preparando rankings e um recorde de distância salvo no seu aparelho."
+  },
+  "play": {
+    "description": "Escolha uma missão com tempo ou o desafio infinito e toque nos botões diagonais para pular de folha em folha.",
+    "body": "O jogo na web está a caminho. Os links das lojas estarão disponíveis no lançamento."
+  },
+  "privacy": {
+    "description": "Esta política explica como o app Pongdang Trilha de Lótus e seu site oficial tratam os dados.",
+    "sections": [
+      [
+        "Neste site",
+        "O site guarda sua preferência de idioma no navegador. Você pode apagá-la nas configurações do navegador. O GitHub Pages hospeda este site e registra e armazena os endereços IP dos visitantes nos logs de acesso por segurança."
+      ],
+      [
+        "Dados salvos no seu aparelho",
+        "No aparelho, o app guarda sua melhor distância, suas configurações de som, música e vibração, e seu progresso nas missões."
+      ],
+      [
+        "Salvamento na nuvem e rankings",
+        "Quando os serviços da plataforma estão conectados, o app sincroniza seus melhores recordes pelo iCloud no iOS ou pelo serviço Jogos Salvos do Google Play Games no Android. As pontuações de ranking são enviadas à parte ao Game Center no iOS ou ao Google Play Games no Android. Outros jogadores podem ver seu nome de perfil da plataforma e suas pontuações nos rankings."
+      ],
+      [
+        "Compras no app",
+        "Se o jogo oferecer um pacote opcional, a App Store ou o Google Play processam o pagamento e guardam o registro da compra. O app verifica o status da compra para desbloquear ou restaurar. Números de cartão não são enviados à ipe Studio."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "Estes termos se aplicam ao app Pongdang Trilha de Lótus e ao site oficial fornecidos pela ipe Studio.",
+    "sections": [
+      [
+        "Jogar o jogo",
+        "Você pode jogar para uso pessoal, de graça e sem anúncios. Não manipule registros de ranking nem atrapalhe o uso do jogo por outros jogadores."
+      ],
+      [
+        "Serviços da plataforma",
+        "Salvamento na nuvem, rankings e compras seguem os termos da plataforma correspondente. Veja a Política de Privacidade sobre como os dados são tratados."
+      ],
+      [
+        "Mudanças",
+        "Podemos atualizar o jogo e estes termos. Continuar usando após uma atualização significa que você aceita a versão atual. Seus direitos legais de consumidor continuam valendo."
+      ]
+    ]
+  },
+  "journal": {
+    "description": "Notas sobre as regras e as escolhas de design de Pongdang Trilha de Lótus.",
+    "empty": "A primeira história de desenvolvimento está a caminho."
+  }
+}

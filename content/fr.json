@@ -1,0 +1,81 @@
+{
+  "brand": "Pongdang Sentier de Lotus",
+  "genre": "Aventure de sauts dans l’étang",
+  "nav": {
+    "play": "Comment jouer",
+    "journal": "Journal",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d’utilisation",
+    "menu": "Menu",
+    "footer": "Navigation de pied de page"
+  },
+  "coming": "Bientôt disponible",
+  "contact": "Contact",
+  "home": {
+    "tagline": "Bondis sur les nénuphars. Illumine le sentier.",
+    "description": "Touche les deux boutons en diagonale pour faire sauter ta grenouille sur les nénuphars et les fleurs flottantes. Enchaîne les fleurs pour monter les combos et devance la marée montante.",
+    "rules_title": "Le déroulé d’une partie",
+    "rules": [
+      [
+        "Saute en diagonale",
+        "Deux grands boutons envoient ta grenouille à la ligne suivante, une case à gauche ou à droite. Atterris uniquement sur les nénuphars et fleurs ouverts."
+      ],
+      [
+        "Enchaîne les fleurs",
+        "Atterrir sur un lotus ouvre les boutons de la ligne suivante et ajoute des pétales. Garde la chaîne pour faire monter le combo."
+      ],
+      [
+        "Devance la marée",
+        "La marée s’accélère avec le temps. Rate un nénuphar et tu tombes à l’eau : atteins l’objectif avant d’être rattrapé."
+      ]
+    ],
+    "launch_title": "Plans de sortie",
+    "launch_body": "À la sortie, tu pourras jouer à trois missions chronométrées et à un mode distance sans fin, sans publicité. Nous préparons des classements et un record de distance enregistré sur ton appareil."
+  },
+  "play": {
+    "description": "Choisis une mission chronométrée ou le défi sans fin, puis touche les boutons en diagonale pour sauter de nénuphar en nénuphar.",
+    "body": "La version web est en préparation. Les liens vers les boutiques seront disponibles à la sortie."
+  },
+  "privacy": {
+    "description": "Cette politique explique comment l’app Pongdang Sentier de Lotus et son site officiel traitent les données.",
+    "sections": [
+      [
+        "Sur ce site",
+        "Le site enregistre ta préférence de langue dans ton navigateur. Tu peux l’effacer dans les réglages du navigateur. GitHub Pages héberge ce site et enregistre et conserve les adresses IP des visiteurs dans les journaux d’accès pour la sécurité."
+      ],
+      [
+        "Données enregistrées sur ton appareil",
+        "Sur ton appareil, l’app enregistre ta meilleure distance, tes réglages de son, de musique et de vibrations, et ta progression dans les missions."
+      ],
+      [
+        "Sauvegarde cloud et classements",
+        "Lorsque les services de la plateforme sont connectés, l’app synchronise tes meilleurs records via iCloud sur iOS ou le service Parties enregistrées de Google Play Jeux sur Android. Les scores de classement sont envoyés séparément à Game Center sur iOS ou à Google Play Jeux sur Android. D’autres joueurs peuvent voir ton nom de profil de plateforme et tes scores dans les classements."
+      ],
+      [
+        "Achats intégrés",
+        "Si le jeu propose un pack facultatif, l’App Store ou Google Play traite le paiement et conserve l’historique d’achat. L’app vérifie l’état de l’achat pour le débloquer ou le restaurer. Les numéros de carte ne sont pas transmis à ipe Studio."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "Ces conditions s’appliquent à l’app Pongdang Sentier de Lotus et à son site officiel fournis par ipe Studio.",
+    "sections": [
+      [
+        "Jouer au jeu",
+        "Tu peux jouer pour un usage personnel, gratuitement et sans publicité. Ne manipule pas les classements et ne gêne pas l’usage du jeu par les autres joueurs."
+      ],
+      [
+        "Services de la plateforme",
+        "La sauvegarde cloud, les classements et les achats relèvent des conditions de la plateforme concernée. Voir la Politique de confidentialité pour le traitement des données."
+      ],
+      [
+        "Modifications",
+        "Nous pouvons mettre à jour le jeu et ces conditions. Continuer à l’utiliser après une mise à jour vaut acceptation de la version en vigueur. Tes droits légaux de consommateur s’appliquent."
+      ]
+    ]
+  },
+  "journal": {
+    "description": "Notes sur les règles et les choix de design de Pongdang Sentier de Lotus.",
+    "empty": "La première histoire de développement est en préparation."
+  }
+}

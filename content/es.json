@@ -1,0 +1,81 @@
+{
+  "brand": "Pongdang Sendero de Loto",
+  "genre": "Aventura de saltos en el estanque",
+  "nav": {
+    "play": "Cómo jugar",
+    "journal": "Diario",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de uso",
+    "menu": "Menú",
+    "footer": "Navegación del pie"
+  },
+  "coming": "Próximamente",
+  "contact": "Contacto",
+  "home": {
+    "tagline": "Salta las hojas de loto. Ilumina el sendero.",
+    "description": "Toca los dos botones diagonales para saltar con tu rana entre hojas y flores flotantes. Encadena flores para sumar combos y no dejes que suba la marea.",
+    "rules_title": "Cómo va una partida",
+    "rules": [
+      [
+        "Salta en diagonal",
+        "Dos botones grandes llevan a tu rana a la fila siguiente, una casilla a la izquierda o a la derecha. Aterriza solo en hojas y flores abiertas."
+      ],
+      [
+        "Encadena las flores",
+        "Aterrizar en un loto abre los capullos de la fila siguiente y suma pétalos. Mantén la cadena para subir el combo."
+      ],
+      [
+        "Gana a la marea",
+        "La marea se acelera con el tiempo. Si fallas una hoja, caes al agua: llega a la meta antes de que te alcance."
+      ]
+    ],
+    "launch_title": "Planes de lanzamiento",
+    "launch_body": "Al lanzarse podrás jugar tres misiones con tiempo y un modo sin fin de distancia, sin anuncios. Estamos preparando clasificaciones y un récord de distancia guardado en tu dispositivo."
+  },
+  "play": {
+    "description": "Elige una misión con tiempo o el reto sin fin y toca los botones diagonales para saltar de hoja en hoja.",
+    "body": "El juego en web está en camino. Los enlaces a las tiendas estarán disponibles en el lanzamiento."
+  },
+  "privacy": {
+    "description": "Esta política explica cómo la app Pongdang Sendero de Loto y su sitio web oficial tratan los datos.",
+    "sections": [
+      [
+        "En este sitio web",
+        "El sitio guarda tu preferencia de idioma en tu navegador. Puedes borrarla en los ajustes del navegador. GitHub Pages aloja este sitio y registra y guarda las direcciones IP de los visitantes en los registros de acceso por seguridad."
+      ],
+      [
+        "Datos guardados en tu dispositivo",
+        "En tu dispositivo, la app guarda tu mejor distancia, tus ajustes de sonido, música y vibración, y tu avance en las misiones."
+      ],
+      [
+        "Guardado en la nube y clasificaciones",
+        "Cuando se conectan los servicios de la plataforma, la app sincroniza tus mejores récords con iCloud en iOS o con el servicio Juegos guardados de Google Play Games en Android. Los puntos de clasificación se envían aparte a Game Center en iOS o a Google Play Games en Android. Otros jugadores pueden ver tu nombre de perfil de la plataforma y tus puntos en las clasificaciones."
+      ],
+      [
+        "Compras dentro de la app",
+        "Si el juego ofrece un paquete opcional, la App Store o Google Play procesan el pago y guardan el registro de compra. La app comprueba el estado de compra para desbloquearlo o restaurarlo. Los números de tarjeta no se envían a ipe Studio."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "Estos términos se aplican a la app Pongdang Sendero de Loto y a su sitio web oficial de ipe Studio.",
+    "sections": [
+      [
+        "Jugar al juego",
+        "Puedes jugar para uso personal, gratis y sin anuncios. No manipules los registros de clasificación ni interfieras con el uso del juego por otros jugadores."
+      ],
+      [
+        "Servicios de la plataforma",
+        "El guardado en la nube, las clasificaciones y las compras se rigen por los términos de la plataforma correspondiente. Consulta la Política de privacidad para saber cómo se tratan los datos."
+      ],
+      [
+        "Cambios",
+        "Podemos actualizar el juego y estos términos. Seguir usándolo tras una actualización significa que aceptas la versión vigente. Se aplican tus derechos legales como consumidor."
+      ]
+    ]
+  },
+  "journal": {
+    "description": "Notas sobre las reglas y las decisiones de diseño de Pongdang Sendero de Loto.",
+    "empty": "La primera historia de desarrollo está en camino."
+  }
+}

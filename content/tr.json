@@ -1,0 +1,81 @@
+{
+  "brand": "Pongdang Nilüfer Yolu",
+  "genre": "Gölet Zıplama Macerası",
+  "nav": {
+    "play": "Nasıl oynanır",
+    "journal": "Günlük",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları",
+    "menu": "Menü",
+    "footer": "Alt bilgi gezinmesi"
+  },
+  "coming": "Çok yakında",
+  "contact": "İletişim",
+  "home": {
+    "tagline": "Nilüfer yapraklarında zıpla. Nilüfer yolunu aydınlat.",
+    "description": "İki çapraz düğmeye dokunarak kurbağanı yüzen nilüfer yaprakları ve çiçekleri arasında zıplat. Çiçekleri zincirleyip kombo yap ve yükselen suyu geç.",
+    "rules_title": "Bir tur nasıl işler",
+    "rules": [
+      [
+        "Çapraz zıpla",
+        "İki büyük düğme kurbağanı bir sonraki sıraya, bir kare sola ya da sağa gönderir. Yalnızca açık yaprak ve çiçeklere kon."
+      ],
+      [
+        "Çiçekleri zincirle",
+        "Nilüfere konduğunda bir sonraki sıradaki tomurcuklar açılır ve taç yapraklar eklenir. Zinciri sürdürerek komboyu yükselt."
+      ],
+      [
+        "Suyu geç",
+        "Su zamanla hızlanır. Bir yaprağı kaçırırsan suya düşersin; su sana yetişmeden hedefe ulaş."
+      ]
+    ],
+    "launch_title": "Çıkış planları",
+    "launch_body": "Çıkışta reklamsız üç süreli görev ve sonsuz mesafe modunu oynayabilirsin. Sıralama tabloları ve cihazında saklanan en uzak mesafe rekoru hazırlanıyor."
+  },
+  "play": {
+    "description": "Süreli bir görev ya da sonsuz mücadeleyi seç, sonra yapraktan yaprağa zıplamak için çapraz düğmelere dokun.",
+    "body": "Web sürümü hazırlanıyor. Mağaza bağlantıları çıkışta sunulacak."
+  },
+  "privacy": {
+    "description": "Bu politika, Pongdang Nilüfer Yolu uygulamasının ve resmî sitesinin verileri nasıl işlediğini açıklar.",
+    "sections": [
+      [
+        "Bu sitede",
+        "Site, dil tercihini tarayıcında saklar. Tarayıcı ayarlarından silebilirsin. GitHub Pages bu siteyi barındırır ve güvenlik için ziyaretçilerin IP adreslerini erişim kayıtlarında kaydeder ve saklar."
+      ],
+      [
+        "Cihazında saklanan veriler",
+        "Cihazında uygulama en uzak mesafeni, ses, müzik ve dokunma ayarlarını ve görevlerdeki ilerlemeni saklar."
+      ],
+      [
+        "Bulut kaydı ve sıralama tabloları",
+        "Platform hizmetleri bağlandığında uygulama en iyi rekorlarını iOS’ta iCloud veya Android’de Google Play Oyunlar Kayıtlı Oyunlar hizmetiyle eşitler. Sıralama puanları ayrıca iOS’ta Game Center’a veya Android’de Google Play Oyunlar’a gönderilir. Diğer oyuncular sıralama tablolarında platform profil adını ve puanlarını görebilir."
+      ],
+      [
+        "Uygulama içi satın almalar",
+        "Oyun isteğe bağlı bir paket sunarsa ödemeyi App Store veya Google Play işler ve satın alma kaydını tutar. Uygulama, paketi açmak veya geri yüklemek için satın alma durumunu denetler. Kart numaraları ipe Studio’ya gönderilmez."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "Bu koşullar, ipe Studio’nun sunduğu Pongdang Nilüfer Yolu uygulaması ve resmî sitesi için geçerlidir.",
+    "sections": [
+      [
+        "Oyunu oynamak",
+        "Kişisel kullanım için ücretsiz ve reklamsız oynayabilirsin. Sıralama kayıtlarını değiştirme ve diğer oyuncuların oyun kullanımını engelleme."
+      ],
+      [
+        "Platform hizmetleri",
+        "Bulut kaydı, sıralama tabloları ve satın almalar ilgili platform koşullarına tabidir. Verilerin nasıl işlendiği için Gizlilik Politikası’na bak."
+      ],
+      [
+        "Değişiklikler",
+        "Oyunu ve bu koşulları güncelleyebiliriz. Bir güncellemeden sonra kullanmaya devam etmen, güncel sürümü kabul ettiğin anlamına gelir. Yasal tüketici hakların geçerlidir."
+      ]
+    ]
+  },
+  "journal": {
+    "description": "Pongdang Nilüfer Yolu’nun kuralları ve tasarım tercihleri üzerine notlar.",
+    "empty": "İlk geliştirme hikâyesi hazırlanıyor."
+  }
+}
