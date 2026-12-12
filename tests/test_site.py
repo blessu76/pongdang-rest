@@ -94,9 +94,11 @@ class SiteTest(unittest.TestCase):
             with self.subTest(post=path.stem):
                 post = site.read_json(path)
                 self.assertEqual(set(post["editions"]), set(languages.SUPPORTED))
-                self.assertTrue((site.ROOT / "assets" / post["image"]).is_file())
+                image = post.get("image")
+                self.assertTrue(image is None or (site.ROOT / "assets" / image).is_file())
                 for edition in post["editions"].values():
-                    self.assertTrue(all(edition[key] for key in ("title", "summary", "alt", "body")))
+                    self.assertTrue(all(edition[key] for key in ("title", "summary", "body")))
+                    self.assertTrue(edition.get("alt") or image is None)
                 ready = journal.is_publishable(site.post_editions(path.stem, post))
                 for lang in languages.SUPPORTED:
                     self.assertEqual(

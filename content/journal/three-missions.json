@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-13",
+  "editions": {
+    "ko": {
+      "title": "시간 미션 셋을 고르는 마음",
+      "summary": "연못 건너기·꽃길 잇기·꽃잎 모으기 — 같은 연못에서 숫자만 바꿔 서로 다른 걸 시키는 세 가지 도전 이야기.",
+      "body": [
+        "퐁당 연꽃길의 시간 미션은 셋이에요. 연못 건너기는 35초 안에 30칸을 건너야 하고, 꽃길 잇기는 45초 안에 연꽃을 8연속으로 이어야 하며, 꽃잎 모으기는 60초 동안 꽃잎 55장을 모아야 해요. 세 미션 모두 개구리가 뛰는 규칙은 같고, 이기는 조건만 달라요.",
+        "재미있었던 건 같은 판 위에 조건만 얹으면 미션이 성격을 바꾼다는 점이었어요. 연못 건너기는 한 칸 한 칸이 곧 점수라서 멈추면 손해고, 꽃길 잇기는 콤보를 한 번도 끊지 않아야 하니 안전한 연잎으로 새는 순간을 참아야 해요. 꽃잎 모으기는 콤보를 이어야 꽃잎이 쌓여서, 이어가면서 버티는 쪽을 고르게 됩니다. 같은 버튼을 눌러도 목표가 다르면 손이 다르게 움직여요.",
+        "그래서 대기 화면에서는 세 미션 카드 아래에 각 목표를 한 줄로 적어 두었어요. 어떤 미션을 고르느냐가 '빨리 갈까, 끊지 말까, 오래 쌓을까'를 먼저 정하는 일이 되도록요. 무한 도전은 그 위에 시간표를 없앤 모드고요."
+      ],
+      "copy_review": "pending",
+      "copy_review_date": ""
+    },
+    "en": {
+      "title": "Choosing among three timed missions",
+      "summary": "Cross the Pond, Thread the Flowers, Gather Petals — three challenges that use the same pond and only change the numbers.",
+      "body": [
+        "Pongdang Lotus Path has three timed missions. Cross the Pond asks you to travel 30 steps within 35 seconds; Thread the Flowers asks for a run of 8 lotus landings within 45 seconds; Gather Petals asks for 55 petals within 60 seconds. In all three the frog jumps by the same rules — only the winning condition changes.",
+        "What was fun is that stacking a condition on the same board changes its character. Cross the Pond turns every step into score, so pausing costs you; Thread the Flowers demands an unbroken combo, so you have to resist leaking onto a safe leaf; Gather Petals rewards pushing the combo so the petals stack, which turns it into a test of holding a streak. The same buttons make your hands move differently depending on the goal.",
+        "So on the wait screen each mission card carries its goal in one line. Picking a mission first decides whether you want to move fast, keep a streak, or build a pile. Endless is the mode above them that removes the clock entirely."
+      ],
+      "copy_review": "pending",
+      "copy_review_date": ""
+    },
+    "ja": {
+      "title": "時間ミッション3つを選ぶ心",
+      "summary": "池を渡る・花道をつなぐ・花びらを集める——同じ池で数字だけを変えた3つの挑戦の話。",
+      "body": [
+        "ポンダン 蓮の小道の時間ミッションは3つです。池を渡るは35秒で30マス進み、花道をつなぐは45秒で蓮の花に8連続で着地し、花びらを集めるは60秒で花びら55枚を集めます。3つともカエルの跳び方は同じで、勝ちの条件だけが変わります。",
+        "面白かったのは、同じ盤に条件を足すだけでミッションの性格が変わることでした。池を渡るは1マスがそのまま得点なので止まると損、花道をつなぐはコンボを一度も切れないので安全な葉に逃げたくなる瞬間をこらえます。花びらを集めるはコンボをつないだ方が花びらが積み上がるので、つなぎながら耐える方を選ぶことになります。同じボタンでも目標が違えば手の動きが変わります。",
+        "だから待機画面では3つのミッションカードの下にそれぞれの目標を1行で書いています。どのミッションを選ぶかが「速く行くか、切らずにいくか、長く積むか」を先に決めることになるように。無限挑戦はその上で時計を外したモードです。"
+      ],
+      "copy_review": "pending",
+      "copy_review_date": ""
+    },
+    "zh-Hant": {
+      "title": "挑選三個限時任務的心情",
+      "summary": "跨越池塘、串起花徑、收集花瓣——在同一個池塘上只改數字的三種挑戰。",
+      "body": [
+        "砰咚 蓮花小徑有三個限時任務。跨越池塘要在 35 秒內前進 30 格；串起花徑要在 45 秒內連續 8 次落在蓮花上；收集花瓣要在 60 秒內收集 55 片花瓣。三者的青蛙跳法完全相同，只有勝利條件不同。",
+        "有意思的是，在同一塊盤面上加一個條件，任務的性格就會改變。跨越池塘把每一格都變成得分，所以停下來就是損失；串起花徑要求連擊不斷，於是你得忍住往安全荷葉上逃的那一瞬間；收集花瓣則因為連擊越長花瓣堆得越多，變成考驗你能否維持連段。同樣的按鈕，目標不同，手的動作就不同。",
+        "所以在等待畫面上，我們在每張任務卡下用一行寫出各自的目標。先選任務，等於先決定「要快、要不斷、還是要久」。無限挑戰則是把計時整個拿掉、放在它們之上的模式。"
+      ],
+      "copy_review": "pending",
+      "copy_review_date": ""
+    },
+    "es": {
+      "title": "Elegir entre tres misiones con tiempo",
+      "summary": "Cruzar el Estanque, Encadenar las Flores, Reunir Pétalos: tres retos que usan el mismo estanque y solo cambian los números.",
+      "body": [
+        "Pongdang Sendero de Loto tiene tres misiones con tiempo. Cruzar el Estanque pide avanzar 30 casillas en 35 segundos; Encadenar las Flores pide 8 aterrizajes seguidos en loto en 45 segundos; Reunir Pétalos pide 55 pétalos en 60 segundos. En las tres la rana salta con las mismas reglas; solo cambia la condición para ganar.",
+        "Lo divertido es que añadir una condición al mismo tablero le cambia el carácter. Cruzar el Estanque convierte cada casilla en puntos, así que detenerse te cuesta; Encadenar las Flores exige un combo sin cortes, así que hay que aguantar las ganas de escapar a una hoja segura; Reunir Pétalos premia estirar el combo, porque así se apilan los pétalos, y por eso se vuelve una prueba de mantener la racha. Los mismos botones mueven tus manos distinto según el objetivo.",
+        "Por eso, en la pantalla de espera, cada tarjeta de misión lleva su objetivo en una línea. Elegir misión decide primero si quieres ir rápido, no cortar la racha o acumular sin parar. El Desafío Infinito es el modo que quita el reloj por completo."
+      ],
+      "copy_review": "pending",
+      "copy_review_date": ""
+    },
+    "pt-BR": {
+      "title": "Escolher entre três missões com tempo",
+      "summary": "Atravessar a Lagoa, Enfiar as Flores, Juntar Pétalas — três desafios que usam a mesma lagoa e só mudam os números.",
+      "body": [
+        "Pongdang Trilha de Lótus tem três missões com tempo. Atravessar a Lagoa pede avançar 30 casas em 35 segundos; Enfiar as Flores pede 8 pousos seguidos em lótus em 45 segundos; Juntar Pétalas pede 55 pétalas em 60 segundos. Nas três o sapo pula pelas mesmas regras — só muda a condição de vitória.",
+        "O legal é que acrescentar uma condição ao mesmo tabuleiro muda o caráter dele. Atravessar a Lagoa transforma cada casa em ponto, então parar te custa; Enfiar as Flores exige um combo sem quebras, então é preciso resistir à vontade de fugir para uma folha segura; Juntar Pétalas recompensa esticar o combo, porque assim as pétalas se acumulam, e por isso vira uma prova de manter a sequência. Os mesmos botões movem suas mãos de outro jeito conforme o objetivo.",
+        "Por isso, na tela de espera, cada cartão de missão traz seu objetivo numa linha. Escolher a missão é decidir antes se você quer ir rápido, não cortar a sequência ou empilhar sem parar. O Desafio Infinito é o modo acima deles que tira o relógio."
+      ],
+      "copy_review": "pending",
+      "copy_review_date": ""
+    },
+    "fr": {
+      "title": "Choisir entre trois missions chronométrées",
+      "summary": "Traverser l’étang, Enchaîner les fleurs, Récolter les pétales — trois défis sur le même étang qui ne changent que les nombres.",
+      "body": [
+        "Pongdang Sentier de Lotus propose trois missions chronométrées. Traverser l’étang demande d’avancer de 30 cases en 35 secondes ; Enchaîner les fleurs demande 8 atterrissages d’affilée sur un lotus en 45 secondes ; Récolter les pétales demande 55 pétales en 60 secondes. Dans les trois, la grenouille saute selon les mêmes règles : seule la condition de victoire change.",
+        "Le plus amusant, c’est qu’ajouter une condition au même plateau en change le caractère. Traverser l’étang fait de chaque case un point, donc s’arrêter coûte cher ; Enchaîner les fleurs exige un combo sans coupure, il faut donc résister à l’envie de filer vers un nénuphar sûr ; Récolter les pétales récompense un combo étiré, car les pétales s’empilent, et devient donc une épreuve de maintien de série. Les mêmes boutons font bouger tes mains autrement selon l’objectif.",
+        "C’est pourquoi, sur l’écran d’attente, chaque carte de mission affiche son objectif en une ligne. Choisir une mission, c’est décider d’abord si tu veux aller vite, ne pas couper ta série ou empiler sans fin. Le Défi sans fin est le mode au-dessus d’elles qui retire le chrono."
+      ],
+      "copy_review": "pending",
+      "copy_review_date": ""
+    },
+    "de": {
+      "title": "Die Wahl zwischen drei Zeitmissionen",
+      "summary": "Teich überqueren, Blütenweg reihen, Blütenblätter sammeln — drei Herausforderungen auf demselben Teich, bei denen nur die Zahlen wechseln.",
+      "body": [
+        "Pongdang Lotuspfad hat drei Zeitmissionen. Teich überqueren verlangt 30 Felder in 35 Sekunden; Blütenweg reihen verlangt 8 Lotuslandungen in Folge in 45 Sekunden; Blütenblätter sammeln verlangt 55 Blütenblätter in 60 Sekunden. In allen dreien springt der Frosch nach denselben Regeln — nur die Siegbedingung ändert sich.",
+        "Das Schöne daran: Legt man dieselbe Bedingung auf dasselbe Brett, ändert sich sein Charakter. Teich überqueren macht jedes Feld zu Punkten, also kostet Innehalten; Blütenweg reihen verlangt einen Combo ohne Bruch, also muss man den Moment aushalten, in dem man auf ein sicheres Blatt ausweichen will; Blütenblätter sammeln belohnt einen langen Combo, weil sich so die Blätter stapeln, und wird damit zur Prüfung, eine Serie zu halten. Dieselben Tasten bewegen deine Hände je nach Ziel anders.",
+        "Darum trägt auf dem Wartebildschirm jede Missionskarte ihr Ziel in einer Zeile. Eine Mission zu wählen heißt zuerst zu entscheiden, ob du schnell sein, nicht abreißen oder lange sammeln willst. Die Endlos-Herausforderung ist der Modus darüber, der die Uhr ganz wegnimmt."
+      ],
+      "copy_review": "pending",
+      "copy_review_date": ""
+    },
+    "id": {
+      "title": "Memilih di antara tiga misi berwaktu",
+      "summary": "Menyeberang Kolam, Merangkai Bunga, Mengumpulkan Kelopak — tiga tantangan di kolam yang sama yang hanya mengganti angkanya.",
+      "body": [
+        "Pongdang Jalur Teratai punya tiga misi berwaktu. Menyeberang Kolam meminta maju 30 petak dalam 35 detik; Merangkai Bunga meminta 8 pendaratan teratai beruntun dalam 45 detik; Mengumpulkan Kelopak meminta 55 kelopak dalam 60 detik. Di ketiganya katak melompat dengan aturan yang sama — hanya syarat menangnya yang berubah.",
+        "Yang seru, menambah syarat pada papan yang sama mengubah karakternya. Menyeberang Kolam membuat tiap petak jadi nilai, jadi berhenti merugikanmu; Merangkai Bunga menuntut kombo tanpa putus, jadi kamu harus menahan godaan kabur ke daun aman; Mengumpulkan Kelopak memberi hadiah pada kombo yang panjang, karena kelopak menumpuk, dan karena itu jadi ujian menjaga rentetan. Tombol yang sama membuat tanganmu bergerak berbeda sesuai tujuan.",
+        "Karena itu, di layar tunggu, tiap kartu misi memuat tujuannya dalam satu baris. Memilih misi berarti lebih dulu memutuskan apakah kamu mau cepat, tak memutus rentetan, atau menumpuk lama. Tantangan Tanpa Batas adalah mode di atas ketiganya yang mencabut jamnya."
+      ],
+      "copy_review": "pending",
+      "copy_review_date": ""
+    },
+    "th": {
+      "title": "การเลือกมิชชันจับเวลา 3 แบบ",
+      "summary": "ข้ามสระ เชื่อมทางดอกบัว เก็บกลีบดอก — สามความท้าทายบนสระเดียวกันที่เปลี่ยนแค่ตัวเลข",
+      "body": [
+        "โป๊งดัง เส้นทางดอกบัวมีมิชชันจับเวลา 3 แบบ ข้ามสระต้องไปให้ครบ 30 ช่องใน 35 วินาที เชื่อมทางดอกบัวต้องลงบนดอกบัวติดกัน 8 ครั้งใน 45 วินาที เก็บกลีบดอกต้องเก็บกลีบ 55 กลีบใน 60 วินาที ทั้งสามแบบกบกระโดดด้วยกติกาเดียวกัน เปลี่ยนแค่เงื่อนไขชนะ",
+        "ที่สนุกคือการเติมเงื่อนไขลงบนกระดานเดิมเพียงอย่างเดียวก็เปลี่ยนนิสัยของมิชชันได้ ข้ามสระทำให้ทุกช่องเป็นคะแนน หยุดจึงเสียเปรียบ เชื่อมทางดอกบัวต้องไม่ให้คอมโบขาด จึงต้องอดใจตอนอยากหนีไปใบบัวที่ปลอดภัย เก็บกลีบดอกยิ่งต่อคอมโบยิ่งได้กลีบกองเพิ่ม จึงกลายเป็นการทดสอบการรักษาสตรีค ปุ่มเดียวกันแต่เป้าหมายต่างกันทำให้มือขยับไม่เหมือนกัน",
+        "เพราะแบบนั้น หน้าจอรอจึงเขียนเป้าหมายของแต่ละการ์ดมิชชันไว้หนึ่งบรรทัด การเลือกมิชชันจึงเท่ากับเลือกก่อนว่าจะไปให้เร็ว ไม่ให้ขาด หรือกองให้ยาว ส่วนโหมดไม่จำกัดคือโหมดที่อยู่เหนือขึ้นไปซึ่งถอดนาฬิกาออก"
+      ],
+      "copy_review": "pending",
+      "copy_review_date": ""
+    },
+    "vi": {
+      "title": "Chọn giữa ba nhiệm vụ tính giờ",
+      "summary": "Băng Ao, Nối Hoa, Gom Cánh — ba thử thách trên cùng một ao, chỉ đổi con số.",
+      "body": [
+        "Pongdang Lối Hoa Sen có ba nhiệm vụ tính giờ. Băng Ao yêu cầu đi 30 ô trong 35 giây; Nối Hoa yêu cầu 8 lần đáp xuống hoa sen liên tiếp trong 45 giây; Gom Cánh yêu cầu 55 cánh hoa trong 60 giây. Ở cả ba, ếch nhảy theo cùng một luật — chỉ điều kiện thắng là khác.",
+        "Điều thú vị là thêm một điều kiện lên cùng một bàn cờ lại đổi tính cách của nó. Băng Ao biến mỗi ô thành điểm nên dừng lại là mất; Nối Hoa đòi hỏi combo không đứt nên bạn phải nhịn lúc muốn thoát sang chiếc lá an toàn; Gom Cánh thưởng cho combo dài vì cánh hoa chồng lên, và vì thế thành bài kiểm tra giữ chuỗi. Cùng những nút bấm, mục tiêu khác nhau khiến tay bạn di chuyển khác đi.",
+        "Vì vậy trên màn hình chờ, mỗi thẻ nhiệm vụ ghi mục tiêu của nó trong một dòng. Chọn nhiệm vụ trước hết là quyết định bạn muốn đi nhanh, không đứt chuỗi, hay gom cho dài. Thử thách Vô hạn là chế độ nằm trên cả ba, bỏ hẳn đồng hồ."
+      ],
+      "copy_review": "pending",
+      "copy_review_date": ""
+    },
+    "tr": {
+      "title": "Üç zamanlı görev arasında seçim",
+      "summary": "Göleti Geç, Çiçek Yolunu Diz, Taç Yaprağı Topla — aynı gölette yalnızca sayıların değiştiği üç meydan okuma.",
+      "body": [
+        "Pongdang Nilüfer Yolu’nda üç zamanlı görev var. Göleti Geç, 35 saniyede 30 kare ilerlemeni ister; Çiçek Yolunu Diz, 45 saniyede nilüfere 8 kez üst üste konmanı ister; Taç Yaprağı Topla, 60 saniyede 55 taç yaprağı ister. Üçünde de kurbağa aynı kurallarla zıplar — yalnızca kazanma koşulu değişir.",
+        "İşin eğlenceli yanı, aynı tahtaya bir koşul eklemenin onun karakterini değiştirmesiydi. Göleti Geç her kareyi puana çevirir, o yüzden durmak kaybettirir; Çiçek Yolunu Diz kopmayan bir kombo ister, bu yüzden güvenli bir yaprağa kaçma dürtüsüne direnmek gerekir; Taç Yaprağı Topla uzun komboyu ödüllendirir, çünkü yapraklar öyle birikir, ve böylece seriyi koruma sınavına dönüşür. Aynı düğmeler, hedefe göre ellerini başka türlü oynatır.",
+        "Bu yüzden bekleme ekranında her görev kartı hedefini tek satırda taşır. Görev seçmek, önce hızlı mı gitmek, seriyi mi koparmamak ya da uzun mu biriktirmek istediğini belirlemektir. Sonsuz Meydan Okuma bunların üstünde saati tümden kaldıran moddur."
+      ],
+      "copy_review": "pending",
+      "copy_review_date": ""
+    }
+  }
+}
