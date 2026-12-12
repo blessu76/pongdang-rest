@@ -1,4 +1,5 @@
 import hashlib
+import datetime as dt
 import sys
 import unittest
 from html.parser import HTMLParser
@@ -100,10 +101,12 @@ class SiteTest(unittest.TestCase):
                     self.assertTrue(all(edition[key] for key in ("title", "summary", "body")))
                     self.assertTrue(edition.get("alt") or image is None)
                 ready = journal.is_publishable(site.post_editions(path.stem, post))
+                dated = post.get("date")
+                public = not dated or site.parse_date(dated) <= dt.datetime.now(site.KST).date()
                 for lang in languages.SUPPORTED:
                     self.assertEqual(
                         site.route(lang, "journal/" + path.stem)[1:] + "index.html" in self.files,
-                        ready,
+                        ready and public,
                     )
 
     def test_approved_article_builds_with_image_and_localized_navigation(self):
@@ -126,6 +129,91 @@ class SiteTest(unittest.TestCase):
         figures = [img for img in page.tags("img") if img.get("alt")]
         self.assertTrue(figures[0]["alt"])
         self.assertIn(urlsplit(figures[0]["src"]).path[1:], files)
+
+    def _journal_assets(self, slug):
+        return [
+            name for name in self.files
+            if name.endswith("index.html") and f"journal/{slug}/" in name
+        ]
+
+    def test_as_of_defaults_to_kst_today(self):
+        env = dict(site.os.environ)
+        env.pop(site.AS_OF_ENV, None)
+        with patch.dict(site.os.environ, env, clear=True):
+            self.assertEqual(site.as_of(), dt.datetime.now(site.KST).date())
+            self.assertEqual(site.as_of("2026-12-15"), dt.date(2026, 12, 15))
+        with patch.dict(site.os.environ, {site.AS_OF_ENV: "2026-12-14"}):
+            self.assertEqual(site.as_of(), dt.date(2026, 12, 14))
+            self.assertEqual(site.as_of("2026-12-13"), dt.date(2026, 12, 13))
+        with self.assertRaises(ValueError):
+            site.as_of("2026/12/13")
+
+    def test_future_dated_posts_are_withheld_and_released_on_their_date(self):
+        # 예약 발행: 검수(copy_review=iris)를 통과해도 date 가 아직 안 온 글은 공개하지 않는다.
+        posts = {
+            path.stem: site.read_json(path)
+            for path in sorted((site.ROOT / "content/journal").glob("*.json"))
+        }
+        editions = {slug: site.post_editions(slug, post) for slug, post in posts.items()}
+        dated = {slug: post["date"] for slug, post in posts.items() if post.get("date")}
+        self.assertTrue(dated, "예약 발행을 확인할 date 있는 글이 있어야 한다")
+
+        day = min(site.parse_date(value) for value in dated.values()) - dt.timedelta(days=1)
+        before = set(site.scheduled(posts, editions, day))
+        for value in sorted({site.parse_date(v) for v in dated.values()}):
+            after = set(site.scheduled(posts, editions, value))
+            releases = after - before
+            with self.subTest(date=value.isoformat()):
+                self.assertTrue(releases, "%s 에 공개되는 글이 있어야 한다" % value.isoformat())
+                for slug in releases:
+                    self.assertEqual(site.parse_date(posts[slug]["date"]), value)
+            before = after
+
+    def test_build_respects_as_of_for_missing_dated_and_every_language(self):
+        posts = {
+            path.stem: site.read_json(path)
+            for path in sorted((site.ROOT / "content/journal").glob("*.json"))
+        }
+        dated = {slug: site.parse_date(post["date"]) for slug, post in posts.items() if post.get("date")}
+        undated = {slug for slug, post in posts.items() if not post.get("date")}
+        self.assertTrue(dated and undated)
+
+        today = dt.datetime.now(site.KST).date()
+        before = site.expected_files(today)
+        for slug in dated:
+            if dated[slug] > today:
+                with self.subTest(slug=slug):
+                    self.assertEqual(
+                        [name for name in before if f"journal/{slug}/" in name], [],
+                        "미래 글 %s 는 public/ 에 없어야 한다" % slug,
+                    )
+        for slug in undated:
+            with self.subTest(slug=slug):
+                self.assertIn("ko/journal/%s/index.html" % slug, before)
+
+        for slug, value in dated.items():
+            files = site.expected_files(value)
+            for lang in languages.SUPPORTED:
+                with self.subTest(slug=slug, lang=lang):
+                    page = site.route(lang, "journal/" + slug)[1:] + "index.html"
+                    self.assertIn(page, files)
+
+    def test_missing_dated_posts_absent_from_journal_index_and_sitemap(self):
+        today = dt.datetime.now(site.KST).date()
+        files = site.expected_files(today)
+        sitemap = files["sitemap.xml"].decode()
+        posts = {
+            path.stem: site.read_json(path)
+            for path in sorted((site.ROOT / "content/journal").glob("*.json"))
+        }
+        for slug, post in posts.items():
+            if post.get("date") and site.parse_date(post["date"]) > today:
+                with self.subTest(slug=slug):
+                    self.assertNotIn(f"journal/{slug}/", sitemap)
+                    self.assertNotIn(
+                        f"journal/{slug}/".encode(),
+                        files["ko/journal/index.html"],
+                    )
 
 
 if __name__ == "__main__":

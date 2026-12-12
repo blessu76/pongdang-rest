@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 import argparse
+import datetime as dt
 import hashlib
 import json
+import os
+import re
 import sys
 from pathlib import Path
 
@@ -10,7 +13,41 @@ PUBLIC = ROOT / "public"
 sys.path.insert(0, str(ROOT / "vendor"))
 
 from ipe_web_kit import ASSETS, journal, langswitch, languages, seo
-from ipe_web_kit.seo import esc
+from ipe_web_kit.seo import KST, esc
+
+AS_OF_ENV = "PONGDANG_AS_OF"
+DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
+
+
+def parse_date(value):
+    """`YYYY-MM-DD` → datetime.date. 형식이 아니면 ValueError."""
+    text = str(value).strip()
+    if not DATE_RE.fullmatch(text):
+        raise ValueError("날짜 형식이 아닙니다(YYYY-MM-DD): %r" % (value,))
+    return dt.date.fromisoformat(text)
+
+
+def as_of(value=None):
+    """저널 공개 기준일(KST 오늘). --as-of 값 > PONGDANG_AS_OF 환경변수 > KST 오늘 순."""
+    if value is None:
+        value = os.environ.get(AS_OF_ENV)
+    if value:
+        return parse_date(value)
+    return dt.datetime.now(KST).date()
+
+
+def scheduled(posts, editions, on_date):
+    """발행 대상 — 검수(publishable)를 통과했고, 글의 date 가 없거나 date <= on_date(KST 기준일)인 것만.
+
+    date 가 미래인 글은 그날까지 공개하지 않는다(하루 한 편씩 예약 발행).
+    """
+    ready = journal.publishable(editions)
+    out = {}
+    for slug in ready:
+        raw = posts[slug].get("date")
+        if not raw or parse_date(raw) <= on_date:
+            out[slug] = posts[slug]
+    return out
 
 DOMAIN = "pongdang.ipe.rest"
 BASE = f"https://{DOMAIN}"
@@ -235,11 +272,12 @@ def render(lang, page, copy, title, description, body, asset_urls, structured=No
 '''
 
 
-def expected_files():
+def expected_files(on_date=None):
+    on_date = on_date or as_of()
     copies = {lang: read_json(ROOT / "content" / f"{lang}.json") for lang in languages.SUPPORTED}
     posts = {path.stem: read_json(path) for path in sorted((ROOT / "content/journal").glob("*.json"))}
     editions = {slug: post_editions(slug, post) for slug, post in posts.items()}
-    published = {slug: posts[slug] for slug in journal.publishable(editions)}
+    published = scheduled(posts, editions, on_date)
     loaded_assets = {
         name: (ROOT / "assets" / name).read_bytes()
         for name in ("language.js", "icon.png", "jua-logo.woff", "Jua-OFL.txt")
@@ -302,8 +340,15 @@ def expected_files():
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--as-of", dest="as_of", metavar="YYYY-MM-DD",
+                        help="저널 공개 기준일(KST 기본 오늘 · %s 환경변수로도 지정)" % AS_OF_ENV)
     args = parser.parse_args()
-    files = expected_files()
+    try:
+        on_date = as_of(args.as_of)
+    except ValueError as exc:
+        print(exc, file=sys.stderr)
+        return 2
+    files = expected_files(on_date)
     stale = {
         path.relative_to(PUBLIC).as_posix()
         for path in PUBLIC.rglob("*") if path.is_file()
@@ -324,7 +369,7 @@ def main():
             path.write_bytes(data)
         for name in stale:
             (PUBLIC / name).unlink()
-    print(f"공개 파일 {len(files)}개 {'검증' if args.check else '생성'}")
+    print(f"공개 파일 {len(files)}개 {'검증' if args.check else '생성'} (as_of {on_date.isoformat()})")
     return 0
 
 
