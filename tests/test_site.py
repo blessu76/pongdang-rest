@@ -215,6 +215,56 @@ class SiteTest(unittest.TestCase):
                         files["ko/journal/index.html"],
                     )
 
+    def test_every_page_has_absolute_og_image_and_twitter_card(self):
+        # 모든 색인 대상 페이지(12개 언어 · 첫 화면·play·privacy·terms·저널 색인·저널 글)에
+        # og:image(절대 https) · width · height · alt 와 twitter:card=summary_large_image 가 있어야 한다.
+        for name, content in sorted(self.files.items()):
+            if not name.endswith("index.html") or name == "404.html":
+                continue
+            with self.subTest(page=name):
+                page = Page(content)
+                meta = {a.get("property") or a.get("name"): a.get("content") for a in page.tags("meta")}
+                image = meta.get("og:image", "")
+                self.assertTrue(image.startswith("https://"), "og:image 는 절대 주소여야 함: %r" % image)
+                self.assertEqual(meta.get("og:image:width"), "1200")
+                self.assertEqual(meta.get("og:image:height"), "630")
+                self.assertTrue(meta.get("og:image:alt"))
+                self.assertEqual(meta.get("twitter:card"), "summary_large_image")
+
+    def test_og_image_file_is_actually_deployed(self):
+        # og:image 가 가리키는 파일이 실제 배포 산출물에 들어 있어야 한다(주소만 있고 파일이 없으면 404).
+        self.assertTrue(self.files["assets/" + site.OG_IMAGE])
+        for name, content in self.files.items():
+            if name.endswith("index.html"):
+                with self.subTest(page=name):
+                    page = Page(content)
+                    meta = {a.get("property") or a.get("name"): a.get("content") for a in page.tags("meta")}
+                    # og:image 는 우리가 배포하는 실제 파일을 가리킨다.
+                    parts = urlsplit(meta["og:image"])
+                    self.assertIn(parts.path.lstrip("/"), self.files)
+
+    def test_404_page_shape(self):
+        content = self.files["404.html"]
+        page = Page(content)
+        meta = {a.get("property") or a.get("name"): a.get("content") for a in page.tags("meta")}
+        self.assertIn("noindex", meta.get("robots", "").lower())
+        self.assertTrue(meta.get("og:image", "").startswith("https://"))
+        self.assertEqual(meta.get("twitter:card"), "summary_large_image")
+        self.assertEqual(len(page.tags("h1")), 1)
+        # 첫 화면으로 돌아가는 링크가 있어야 한다.
+        hrefs = [a.get("href", "") for a in page.tags("a")]
+        self.assertIn(site.route("en"), hrefs)
+        # 사이트와 같은 모양 — 같은 CSS·아이콘을 싣는다.
+        links = {a["rel"]: a["href"] for a in page.tags("link") if a.get("rel")}
+        for rel in ("stylesheet", "icon"):
+            self.assertIn(rel, links)
+            self.assertIn(urlsplit(links[rel]).path.lstrip("/"), self.files)
+
+    def test_404_not_in_sitemap_and_robots(self):
+        sitemap = self.files["sitemap.xml"].decode()
+        self.assertNotIn("404", sitemap)
+        self.assertNotIn(b"404", self.files["robots.txt"])
+
 
 if __name__ == "__main__":
     unittest.main()
