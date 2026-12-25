@@ -237,16 +237,15 @@ def journal_post(lang, post, asset_urls):
     return detail(edition["title"], edition["summary"], '<div class="prose">' + figure + prose + '</div>')
 
 
-def render(lang, page, copy, title, description, body, asset_urls, structured=None, image=None):
+def render(lang, page, copy, title, description, body, asset_urls, structured=None):
     urls = variants(page)
     headline = title if not page else f'{title} · {copy["brand"]}'
     entry = " data-language-entry" if lang == languages.DEFAULT else ""
     alternates = seo.alternate_links(urls, urls[languages.DEFAULT])
     metadata = f"  {seo.jsonld_script(structured)}\n" if structured else ""
     stylesheet = esc(asset_urls["pongdang.css"])
-    # 공유 미리보기 그림 — 절대 주소(og:image 는 상대 주소를 못 쓴다). 없으면 og:image 줄을 빼지 않고
-    # 여기서 만들지 못한 것이므로 호출부가 반드시 OG_IMAGE 를 넘긴다.
-    og_image = BASE + image if image else BASE + "/assets/" + OG_IMAGE
+    # 공유 미리보기 그림은 절대 주소와 내용 해시를 함께 쓴다.
+    og_image = BASE + asset_urls[OG_IMAGE]
     scripts = [
         langswitch.script({"js": asset_urls["ipe-lang.js"]}),
         f'<script src="{esc(asset_urls["language.js"])}" defer></script>',
@@ -267,6 +266,7 @@ def render(lang, page, copy, title, description, body, asset_urls, structured=No
   <meta property="og:image:height" content="{OG_HEIGHT}">
   <meta property="og:image:alt" content="{esc(headline)}">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{esc(og_image)}">
   <title>{esc(headline)}</title>
   <link rel="canonical" href="{urls[lang]}">
   {alternates}
@@ -284,37 +284,34 @@ def render(lang, page, copy, title, description, body, asset_urls, structured=No
 
 
 def not_found(copy, asset_urls):
-    """404.html — 사이트와 같은 머리·발, 첫 화면으로 돌아가는 링크, noindex. 메타·og 는 기본 언어(en)."""
+    """404.html — 영문 오류 설명과 첫 화면으로 돌아가는 링크, noindex."""
     lang = languages.DEFAULT
-    urls = variants("")
-    headline = f'{copy["brand"]} · 404'
+    description = "The page you requested could not be found."
+    headline = f'Page not found · {copy["brand"]}'
     icon = esc(asset_urls["icon.png"])
     stylesheet = esc(asset_urls["pongdang.css"])
-    scripts = [
-        langswitch.script({"js": asset_urls["ipe-lang.js"]}),
-        f'<script src="{esc(asset_urls["language.js"])}" defer></script>',
-    ]
+    og_image = BASE + asset_urls[OG_IMAGE]
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <meta name="description" content="{esc(seo.meta_desc(copy["home"]["description"]))}">
+  <meta name="description" content="{esc(seo.meta_desc(description))}">
   <meta name="theme-color" content="#eef7f1">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{esc(headline)}">
-  <meta property="og:description" content="{esc(seo.meta_desc(copy["home"]["description"]))}">
+  <meta property="og:description" content="{esc(seo.meta_desc(description))}">
   <meta property="og:url" content="{BASE}{route(lang)}">
-  <meta property="og:image" content="{BASE}/assets/{OG_IMAGE}">
+  <meta property="og:image" content="{esc(og_image)}">
   <meta property="og:image:width" content="{OG_WIDTH}">
   <meta property="og:image:height" content="{OG_HEIGHT}">
   <meta property="og:image:alt" content="{esc(headline)}">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{esc(og_image)}">
   <title>{esc(headline)}</title>
   <link rel="icon" type="image/png" href="{icon}">
   <link rel="stylesheet" href="{stylesheet}">
-  {"".join(scripts)}
 </head>
 <body>
   <header class="site-header">
@@ -326,10 +323,10 @@ def not_found(copy, asset_urls):
     <article class="wrap document not-found">
       <header class="document-header">
         <p class="genre">404</p>
-        <h1>{esc(copy["brand"])}</h1>
-        <p>{esc(copy["home"]["tagline"])}</p>
+        <h1>Page not found</h1>
+        <p>{esc(description)}</p>
       </header>
-      <p class="not-found-back"><a class="primary" href="{route(lang)}">{esc(copy["brand"])}</a></p>
+      <p class="not-found-back"><a class="primary" href="{route(lang)}">Back to {esc(copy["brand"])}</a></p>
     </article>
   </main>
 </body>

@@ -1,5 +1,6 @@
 import hashlib
 import datetime as dt
+import struct
 import sys
 import unittest
 from html.parser import HTMLParser
@@ -259,6 +260,44 @@ class SiteTest(unittest.TestCase):
         for rel in ("stylesheet", "icon"):
             self.assertIn(rel, links)
             self.assertIn(urlsplit(links[rel]).path.lstrip("/"), self.files)
+
+    def test_404_assets_are_root_absolute(self):
+        page = Page(self.files["404.html"])
+        links = {a["rel"]: a["href"] for a in page.tags("link") if a.get("rel")}
+        for rel in ("stylesheet", "icon"):
+            with self.subTest(asset=rel):
+                self.assertTrue(links[rel].startswith("/"), links[rel])
+        self.assertEqual(page.tags("script"), [])
+
+    def test_og_image_uses_canonical_host_and_version(self):
+        digest = hashlib.sha256(self.files["assets/" + site.OG_IMAGE]).hexdigest()[:12]
+        for name, content in sorted(self.files.items()):
+            if not name.endswith(".html"):
+                continue
+            with self.subTest(page=name):
+                page = Page(content)
+                meta = {a.get("property") or a.get("name"): a.get("content") for a in page.tags("meta")}
+                parts = urlsplit(meta["og:image"])
+                self.assertEqual(f"{parts.scheme}://{parts.netloc}", "https://pongdang.ipe.rest")
+                self.assertEqual(parse_qs(parts.query), {"v": [digest]})
+
+    def test_og_image_png_dimensions(self):
+        data = self.files["assets/" + site.OG_IMAGE]
+        self.assertEqual(data[:8], b"\x89PNG\r\n\x1a\n")
+        self.assertEqual(struct.unpack(">II", data[16:24]), (1200, 630))
+
+    def test_404_h1_names_the_error(self):
+        self.assertIn("<h1>Page not found</h1>", self.files["404.html"].decode())
+
+    def test_twitter_image_matches_og_image(self):
+        for name, content in sorted(self.files.items()):
+            if not name.endswith(".html"):
+                continue
+            with self.subTest(page=name):
+                page = Page(content)
+                meta = {a.get("property") or a.get("name"): a.get("content") for a in page.tags("meta")}
+                self.assertTrue(meta.get("twitter:image"))
+                self.assertEqual(meta.get("twitter:image"), meta.get("og:image"))
 
     def test_404_not_in_sitemap_and_robots(self):
         sitemap = self.files["sitemap.xml"].decode()

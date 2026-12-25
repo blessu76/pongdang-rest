@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""og:image 생성기 — 레포에 이미 있는 게임 그림만으로 1200x630 PNG 를 만든다(Python 표준 라이브러리만).
+"""og:image 생성기 — 레포의 실제 플레이 장면과 아이콘으로 1200x630 PNG 를 만든다.
 
-쓰는 그림: `assets/lotus-path-ios-menu.webp`(실제 게임 화면 · sips 로 PNG 로 바꿔 읽는다)와
+Python 표준 라이브러리로 합성하고 macOS AppKit 으로 영문 이름을 그린다.
+쓰는 그림: `assets/og-play-scene.png`(UI 글자 없는 실제 게임 화면 750x470)와
 `assets/icon.png`(게임 아이콘). 생성 AI·외부 이미지는 쓰지 않는다.
 
 그림은 `assets/og-pongdang.png` 로 한 번 만들어 커밋하고, build_site.py 가 이것을 `public/assets/` 에
@@ -9,8 +10,9 @@
 
     python3 scripts/make_og.py
 
-게임 화면은 세로(900x1601)라 그대로는 1200x630 에 안 맞는다. 연못과 흰 카드가 함께 보이는
-가운데 띠를 잘라 오른쪽에 세운 카드로 놓고, 왼쪽에 연못 그라데이션 배경과 아이콘 배지를 둔다.
+실제 플레이 화면은 세로(750x1334)라 그대로는 1200x630 에 안 맞는다. UI 글자가 없는
+가운데 띠를 잘라 오른쪽 카드에 비율을 유지해 놓고, 왼쪽에 원 안의 아이콘과 영문 이름만 둔다.
+글자·아이콘·장면의 바깥 여백은 60px 이상이다.
 """
 import struct
 import subprocess
@@ -19,23 +21,70 @@ import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SHOT = ROOT / "assets/lotus-path-ios-menu.webp"
+SHOT = ROOT / "assets/og-play-scene.png"
 ICON = ROOT / "assets/icon.png"
 OUT = ROOT / "assets/og-pongdang.png"
 
 W, H = 1200, 630
 
-# pongdang.css 의 연못 색(그대로 옮겨 둔 값 — CSS 색을 바꾸면 여기도 고친다).
-SHALLOW = (0x7D, 0xC3, 0xAC)
-DEEP = (0x24, 0x65, 0x5F)
-REFLECTION = (0xD5, 0xEB, 0xD1)
+# pongdang.css 의 잎·먹물 색으로 제목 대비를 확보한다.
+SHALLOW = (0x40, 0x8C, 0x60)
+DEEP = (0x14, 0x3E, 0x3A)
 PAPER = (0xFF, 0xF2, 0xD6)
 
-# 게임 화면에서 잘라 쓸 세로 띠(픽셀) — 연못(초록)과 흰 카드가 함께 보이는 구간.
-CROP_TOP, CROP_BOTTOM = 250, 1010          # 900x760 짜리 띠
-CARD_X, CARD_Y, CARD_W, CARD_H = 690, 55, 430, 520   # 오른쪽 카드 자리
-CARD_RADIUS = 26
-ICON_BADGE = 128
+CROP_TOP, CROP_BOTTOM = 0, 470
+CARD_X, CARD_Y, CARD_W, CARD_H = 590, 149, 530, 332
+CARD_RADIUS = 24
+ICON_BADGE = 120
+
+RENDER_TITLE = r"""
+ObjC.import("AppKit");
+
+function run(argv) {
+  const rect = (x, y, w, h) => $.NSMakeRect(x, y, w, h);
+  const color = (value) => $.NSColor.colorWithCalibratedRedGreenBlueAlpha(
+    ((value >> 16) & 255) / 255,
+    ((value >> 8) & 255) / 255,
+    (value & 255) / 255,
+    1
+  );
+  const drawTitle = (text, y) => {
+    let size = 74;
+    let attributes;
+    let metrics;
+    do {
+      let font = $.NSFont.fontWithNameSize("AvenirNext-DemiBold", size);
+      if (!font) font = $.NSFont.boldSystemFontOfSize(size);
+      attributes = $.NSMutableDictionary.dictionary;
+      attributes.setObjectForKey(font, $.NSFontAttributeName);
+      attributes.setObjectForKey(color(0xFFF2D6), $.NSForegroundColorAttributeName);
+      metrics = $(text).sizeWithAttributes(attributes);
+      if (metrics.width <= 450) break;
+      size -= 1;
+    } while (size > 40);
+    $(text).drawAtPointWithAttributes($.NSMakePoint(60, y), attributes);
+  };
+
+  const base = $.NSImage.alloc.initWithContentsOfFile(argv[0]);
+  if (!base) throw new Error("합성한 공유 그림을 읽지 못했습니다.");
+  const canvas = $.NSImage.alloc.initWithSize($.NSMakeSize(1200, 630));
+  canvas.lockFocusFlipped(true);
+  base.drawInRect(rect(0, 0, 1200, 630));
+  drawTitle("Pongdang", 286);
+  drawTitle("Lotus Path", 371);
+  color(0xFFE298).setFill;
+  $.NSBezierPath.bezierPathWithRoundedRectXRadiusYRadius(rect(60, 486, 96, 10), 5, 5).fill;
+  canvas.unlockFocus;
+
+  const bitmap = $.NSBitmapImageRep.imageRepWithData(canvas.TIFFRepresentation);
+  const png = bitmap.representationUsingTypeProperties(
+    $.NSBitmapImageFileTypePNG,
+    $.NSDictionary.dictionary
+  );
+  if (!png.writeToFileAtomically(argv[0], true)) throw new Error("공유 그림을 저장하지 못했습니다.");
+  return "OK";
+}
+"""
 
 
 def _read_png_rgb(path):
@@ -90,19 +139,6 @@ def _read_png_rgb(path):
         out[y * stride:(y + 1) * stride] = line
         prev = line
     return w, h, out
-
-
-def _webp_to_rgb(path):
-    """webp 를 sips 로 임시 PNG 로 바꿔 읽는다(샌드박스에 PIL 이 없어 시스템 도구를 쓴다)."""
-    tmp = Path(path).with_suffix(".ogtmp.png")
-    try:
-        r = subprocess.run(["sips", "-s", "format", "png", str(path), "--out", str(tmp)],
-                           capture_output=True, text=True)
-        if r.returncode != 0:
-            raise ValueError("sips 변환 실패: %s" % (r.stderr.strip() or r.stdout.strip()))
-        return _read_png_rgb(tmp)
-    finally:
-        tmp.unlink(missing_ok=True)
 
 
 def _lerp(a, b, t):
@@ -203,7 +239,7 @@ def _draw_card(canvas, shot, sw, sh, box, radius):
 
 
 def _draw_icon_badge(canvas, icon, iw, ih, cx, cy, size):
-    _disc(canvas, cx, cy, size // 2 + 10, PAPER)
+    _disc(canvas, cx, cy, size // 2 + 30, PAPER)
     for j in range(size):
         sy = min(ih - 1, j * ih // size)
         for i in range(size):
@@ -213,20 +249,25 @@ def _draw_icon_badge(canvas, icon, iw, ih, cx, cy, size):
 
 
 def build(shot_path=SHOT, icon_path=ICON, out_path=OUT):
-    sw, sh, shot = _webp_to_rgb(shot_path)
+    sw, sh, shot = _read_png_rgb(shot_path)
     iw, ih, icon = _read_png_rgb(icon_path)
     canvas = bytearray(W * H * 3)
     for y in range(H):
         base = _lerp(SHALLOW, DEEP, y / (H - 1))
         o = y * W * 3
         canvas[o:o + W * 3] = bytes(base) * W
-    _disc(canvas, int(W * 0.16), int(H * 0.20), int(W * 0.30), REFLECTION)
-    _disc(canvas, -40, H + 30, 240, (0xE9, 0xF6, 0xEF))
 
     _draw_card(canvas, shot, sw, sh, (CARD_X, CARD_Y, CARD_W, CARD_H), CARD_RADIUS)
-    _draw_icon_badge(canvas, icon, iw, ih, CARD_X - ICON_BADGE, H // 2, ICON_BADGE)
-
+    _draw_icon_badge(canvas, icon, iw, ih, 150, 150, ICON_BADGE)
     _write_png_rgb(out_path, W, H, canvas)
+
+    subprocess.run(
+        ["osascript", "-l", "JavaScript", "-e", RENDER_TITLE, str(out_path)],
+        check=True,
+    )
+    data = Path(out_path).read_bytes()
+    if data[:8] != b"\x89PNG\r\n\x1a\n" or struct.unpack(">II", data[16:24]) != (W, H):
+        raise ValueError("생성 결과가 1200x630 PNG 가 아닙니다: %s" % out_path)
     return out_path
 
 
